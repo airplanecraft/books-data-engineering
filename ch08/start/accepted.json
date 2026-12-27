@@ -1,0 +1,85 @@
+[
+  {
+    "type": "policy",
+    "id": "P-104",
+    "policy_id": "P-104",
+    "product": "travel",
+    "effective_at": "2026-11-01T00:00:00Z",
+    "term_key": "TRAVEL-1",
+    "coverage_cents": 500000
+  },
+  {
+    "type": "policy",
+    "id": "P-H201",
+    "policy_id": "P-H201",
+    "product": "home",
+    "effective_at": "2026-09-01T00:00:00Z",
+    "term_key": "HOME-1",
+    "coverage_cents": 8000000
+  },
+  {
+    "type": "policy",
+    "id": "P-M301",
+    "policy_id": "P-M301",
+    "product": "motor",
+    "effective_at": "2026-09-15T00:00:00Z",
+    "term_key": "MOTOR-1",
+    "coverage_cents": 12000000
+  },
+  {
+    "type": "endorsement",
+    "id": "END-H201-1",
+    "policy_id": "P-H201",
+    "effective_at": "2026-11-01T00:00:00Z",
+    "arrived_at": "2026-10-28T12:00:00Z",
+    "term_key": "HOME-2",
+    "coverage_cents": 9000000,
+    "prior_term_key": "HOME-1"
+  },
+  {
+    "type": "payment",
+    "id": "PAY-104",
+    "policy_id": "P-104",
+    "order_id": "TR-104",
+    "payer_id": "81",
+    "amount_cents": 10000,
+    "currency": "USD"
+  },
+  {
+    "type": "application",
+    "id": "APP-104",
+    "policy_id": "P-104",
+    "order_id": "TR-104",
+    "application_type": "issued_policy_surrender"
+  },
+  {
+    "type": "application",
+    "id": "APP-M301",
+    "policy_id": "P-M301",
+    "application_type": "motor_claim"
+  },
+  {
+    "order_id": "TR-104",
+    "leg": "A",
+    "amount_cents": 6000,
+    "status": "settled",
+    "type": "refund",
+    "id": "TR-104-A",
+    "policy_id": "P-104",
+    "currency": "USD",
+    "effective_at": null,
+    "arrived_at": null
+  },
+  {
+    "order_id": "TR-104",
+    "leg": "B",
+    "amount_cents": 4000,
+    "status": "settled",
+    "type": "refund",
+    "id": "TR-104-B",
+    "policy_id": "P-104",
+    "currency": "USD",
+    "effective_at": "2026-11-05T09:58:00Z",
+    "arrived_at": "2026-11-05T10:05:00Z"
+  }
+]

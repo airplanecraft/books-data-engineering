@@ -1,0 +1,93 @@
+[
+  {
+    "policy_id": "P-104",
+    "valid_from": "2026-11-01T00:00:00Z",
+    "valid_to": null,
+    "term_key": "TRAVEL-1",
+    "coverage_cents": 500000,
+    "version_key": "P-104/TRAVEL-1",
+    "source_id": "P-104",
+    "known_at": "2026-11-01T00:00:00Z",
+    "revision": 1,
+    "premium_cents": 12000,
+    "contract_key": "P-104/TRAVEL-1/r1"
+  },
+  {
+    "policy_id": "P-H201",
+    "valid_from": "2026-09-01T00:00:00Z",
+    "valid_to": null,
+    "term_key": "HOME-1",
+    "coverage_cents": 8000000,
+    "version_key": "P-H201/HOME-1",
+    "source_id": "P-H201",
+    "known_at": "2026-09-01T00:00:00Z",
+    "revision": 1,
+    "premium_cents": 78000,
+    "contract_key": "P-H201/HOME-1/r1"
+  },
+  {
+    "policy_id": "P-H201",
+    "valid_from": "2026-11-01T00:00:00Z",
+    "valid_to": null,
+    "term_key": "HOME-2",
+    "coverage_cents": 9000000,
+    "version_key": "P-H201/HOME-2",
+    "source_id": "END-H201-1",
+    "known_at": "2026-11-01T00:00:00Z",
+    "revision": 1,
+    "premium_cents": 82000,
+    "contract_key": "P-H201/HOME-2/r1"
+  },
+  {
+    "policy_id": "P-M301",
+    "valid_from": "2026-09-15T00:00:00Z",
+    "valid_to": null,
+    "term_key": "MOTOR-1",
+    "coverage_cents": 12000000,
+    "version_key": "P-M301/MOTOR-1",
+    "source_id": "P-M301",
+    "known_at": "2026-09-15T00:00:00Z",
+    "revision": 1,
+    "premium_cents": 106000,
+    "contract_key": "P-M301/MOTOR-1/r1"
+  },
+  {
+    "policy_id": "P-H201",
+    "valid_from": "2026-11-01T00:00:00Z",
+    "valid_to": null,
+    "term_key": "HOME-2",
+    "coverage_cents": 9000000,
+    "version_key": "P-H201/HOME-2",
+    "source_id": "ADJ-H201-2",
+    "known_at": "2026-11-05T10:04:00Z",
+    "revision": 2,
+    "premium_cents": 79000,
+    "contract_key": "P-H201/HOME-2/r2"
+  },
+  {
+    "policy_id": "P-M301",
+    "valid_from": "2026-09-15T00:00:00Z",
+    "valid_to": null,
+    "term_key": "MOTOR-1",
+    "coverage_cents": 12000000,
+    "version_key": "P-M301/MOTOR-1",
+    "source_id": "ADJ-M301-A",
+    "known_at": "2026-11-05T10:12:00Z",
+    "revision": 2,
+    "premium_cents": 104000,
+    "contract_key": "P-M301/MOTOR-1/r2"
+  },
+  {
+    "policy_id": "P-M301",
+    "valid_from": "2026-09-15T00:00:00Z",
+    "valid_to": null,
+    "term_key": "MOTOR-1",
+    "coverage_cents": 12000000,
+    "version_key": "P-M301/MOTOR-1",
+    "source_id": "ADJ-M301-B",
+    "known_at": "2026-11-05T10:12:00Z",
+    "revision": 2,
+    "premium_cents": 108000,
+    "contract_key": "P-M301/MOTOR-1/r2"
+  }
+]

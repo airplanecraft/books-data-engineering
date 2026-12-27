@@ -1,0 +1,40 @@
+{
+  "counts": {
+    "holdout group": 6,
+    "reviewed duplicate": 2
+  },
+  "rows": [
+    {
+      "turn_id": "F500.1",
+      "reason": "holdout group"
+    },
+    {
+      "turn_id": "F501.1",
+      "reason": "reviewed duplicate"
+    },
+    {
+      "turn_id": "F502.1",
+      "reason": "reviewed duplicate"
+    },
+    {
+      "turn_id": "F507.1",
+      "reason": "holdout group"
+    },
+    {
+      "turn_id": "H201.2",
+      "reason": "holdout group"
+    },
+    {
+      "turn_id": "T104.2",
+      "reason": "holdout group"
+    },
+    {
+      "turn_id": "T105.1",
+      "reason": "holdout group"
+    },
+    {
+      "turn_id": "X401.1",
+      "reason": "holdout group"
+    }
+  ]
+}

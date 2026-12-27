@@ -1,0 +1,36 @@
+{
+  "customer/self-service": [
+    {
+      "order_id": "TR-104",
+      "role": "policyholder"
+    }
+  ],
+  "agent/case-work": [
+    {
+      "order_id": "TR-104",
+      "role": "policyholder",
+      "subject": "person-A"
+    },
+    {
+      "order_id": "TR-104",
+      "role": "insured",
+      "subject": "person-B"
+    },
+    {
+      "order_id": "TR-104",
+      "role": "payer",
+      "subject": "person-C"
+    }
+  ],
+  "quality/review": [
+    {
+      "role": "policyholder"
+    },
+    {
+      "role": "insured"
+    },
+    {
+      "role": "payer"
+    }
+  ]
+}

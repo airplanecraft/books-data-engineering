@@ -1,0 +1,20 @@
+{
+  "as_of": "2026-11-05T10:12:00Z",
+  "withdrawals": [
+    {
+      "doc_id": "legacy-contact",
+      "version": 1
+    }
+  ],
+  "inputs": {
+    "archive.json": "a1c7dcd5bb77d51f131ee2374e5a0cc7adc88bf2349d29b06ec8e145cd9c74b0",
+    "chunks.json": "79178ca3cb91708c0e63d51aeb1333f82d48fd3d6763f311f957d612eee4ad9f",
+    "lineage.json": "820a5c2d29a77ee20dfdc247d019d4148d68d758b14f0e8cbccad239679d5615",
+    "queries.json": "1a1d0fa4d5c104ecaa581afe953230b44421cb899b9820103ac87aa7ba82ed05",
+    "sources.json": "449ea261d5d38f20162998683f606a8431297fc67b7a9ca5c94f1ca5c8695c69"
+  },
+  "supplement": {
+    "cases.json": "e048e156e0ffa63add41efa6ed2fdc10422605057711372088bd8d44001f7f49",
+    "vectors.json": "a2e1b1093ba66ab9e2e6dafa00a9b685c0d8ed8c65c98e3775c59d5d8ae68429"
+  }
+}

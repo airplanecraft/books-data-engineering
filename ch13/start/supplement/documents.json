@@ -1,0 +1,109 @@
+[
+  {
+    "doc_id": "refund-faq",
+    "version": 1,
+    "kind": "public",
+    "roles": [
+      "customer",
+      "staff"
+    ],
+    "contract_key": null,
+    "format": "markdown",
+    "heading": "Refund timing",
+    "page": 1,
+    "text": "# Refund timing\nA request starts a review.\nThe desk sends a paper acknowledgment.\n",
+    "valid_from": "2026-11-01T00:00:00Z",
+    "valid_to": "2026-11-05T09:00:00Z",
+    "known_at": "2026-11-01T00:00:00Z",
+    "archive_allowed": true
+  },
+  {
+    "doc_id": "refund-faq",
+    "version": 2,
+    "kind": "public",
+    "roles": [
+      "customer",
+      "staff"
+    ],
+    "contract_key": null,
+    "format": "markdown",
+    "heading": "Refund timing",
+    "page": 1,
+    "text": "# Refund timing\nA refund request starts a review. Settlement requires a receipt.\n",
+    "valid_from": "2026-11-05T09:00:00Z",
+    "valid_to": null,
+    "known_at": "2026-11-05T09:00:00Z",
+    "archive_allowed": true
+  },
+  {
+    "doc_id": "travel-terms",
+    "version": 1,
+    "kind": "contract",
+    "roles": [
+      "customer",
+      "staff"
+    ],
+    "contract_key": "P-104/TRAVEL-1/r1",
+    "format": "text",
+    "heading": "Refund evidence",
+    "page": 1,
+    "text": "A settled receipt confirms the returned amount for each refund leg.\n",
+    "valid_from": "2026-11-01T00:00:00Z",
+    "valid_to": null,
+    "known_at": "2026-11-01T00:00:00Z",
+    "archive_allowed": true
+  },
+  {
+    "doc_id": "home-terms",
+    "version": 2,
+    "kind": "contract",
+    "roles": [
+      "customer",
+      "staff"
+    ],
+    "contract_key": "P-H201/HOME-2/r2",
+    "format": "table",
+    "heading": "Endorsement premium",
+    "page": 1,
+    "text": "Item\tRevised premium\nHome endorsement\tUSD 790.00\n",
+    "valid_from": "2026-11-01T00:00:00Z",
+    "valid_to": null,
+    "known_at": "2026-11-05T10:04:00Z",
+    "archive_allowed": true
+  },
+  {
+    "doc_id": "desk-manual",
+    "version": 1,
+    "kind": "internal",
+    "roles": [
+      "staff"
+    ],
+    "contract_key": null,
+    "format": "markdown",
+    "heading": "Refund timing",
+    "page": 1,
+    "text": "# Refund timing\nUse desk queue R7 for settlement discrepancies.\n",
+    "valid_from": "2026-11-01T00:00:00Z",
+    "valid_to": null,
+    "known_at": "2026-11-01T00:00:00Z",
+    "archive_allowed": true
+  },
+  {
+    "doc_id": "legacy-contact",
+    "version": 1,
+    "kind": "public",
+    "roles": [
+      "customer",
+      "staff"
+    ],
+    "contract_key": null,
+    "format": "text",
+    "heading": "Mail desk",
+    "page": 1,
+    "text": "Send the acknowledgment to the legacy desk.\n",
+    "valid_from": "2026-11-01T00:00:00Z",
+    "valid_to": null,
+    "known_at": "2026-11-01T00:00:00Z",
+    "archive_allowed": true
+  }
+]

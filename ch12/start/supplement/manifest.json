@@ -1,0 +1,15 @@
+{
+  "batch": "desk-104",
+  "version": "ch12-sample-v1",
+  "source": "supplement",
+  "rows": {
+    "case.json": 1,
+    "events.json": 7,
+    "notices.json": 2
+  },
+  "files": {
+    "case.json": "d9b6a77e919bb49ce701b89f92208e7029207b308443410161a13115ebefb99d",
+    "events.json": "089c722dc69c1fa91181037fcf77968047fab9fbafcb4ef1825a5be6f154a913",
+    "notices.json": "9310f7a31070458c5f0ab71eeb1c2ad54531ecb63f678152a66b5d7285657517"
+  }
+}

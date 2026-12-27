@@ -1,0 +1,12 @@
+{
+  "release": "r2",
+  "version": "train-1a75a35e2f64689767e04bccfb769d62c549505cdf28549f7637d215eacb2c54",
+  "train_sha256": "1a75a35e2f64689767e04bccfb769d62c549505cdf28549f7637d215eacb2c54",
+  "rows": [
+    {
+      "line": 1,
+      "turn_id": "F505.1",
+      "group_key": "ce37ecdc7489b6ca0090e1a9d54a42a27dbfebc2b078b9b1659d9b5b16d8136f"
+    }
+  ]
+}

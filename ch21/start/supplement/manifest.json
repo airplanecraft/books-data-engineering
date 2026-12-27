@@ -1,0 +1,13 @@
+{
+  "batch": "desk-104",
+  "version": "ch21-fixture-v1",
+  "source": "ch21",
+  "rows": {
+    "continuation.json": 4,
+    "device.json": 4
+  },
+  "files": {
+    "continuation.json": "44bd386aa879f9beffaa4f2d9b5a430b153a2435b62b6ffccadeadf415627a54",
+    "device.json": "42356b4eced8318c9790211e345e4244652aec9fd11d23c03a639babade25c97"
+  }
+}

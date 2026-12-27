@@ -1,0 +1,17 @@
+{
+  "order_id": "TR-308",
+  "requested": 40,
+  "currency": "USD",
+  "receipts": [
+    {
+      "leg": "B",
+      "amount": 12,
+      "status": "settled"
+    },
+    {
+      "leg": "A",
+      "amount": 28,
+      "status": "settled"
+    }
+  ]
+}

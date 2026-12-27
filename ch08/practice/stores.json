@@ -1,0 +1,12 @@
+{
+  "assignments": [
+    {"store": "S1", "district": "North", "start": "2026-10-01", "end": "2026-11-01"},
+    {"store": "S1", "district": "South", "start": "2026-11-01", "end": null},
+    {"store": "S2", "district": "North", "start": "2026-10-01", "end": null}
+  ],
+  "sales": [
+    {"id": "S-01", "store": "S1", "day": "2026-10-31", "cents": 300},
+    {"id": "S-02", "store": "S1", "day": "2026-11-01", "cents": 500},
+    {"id": "S-03", "store": "S2", "day": "2026-11-01", "cents": 200}
+  ]
+}

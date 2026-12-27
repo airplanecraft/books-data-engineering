@@ -1,0 +1,13 @@
+{
+  "batch": "desk-104",
+  "version": "ch14-sample-v1",
+  "source": "supplement",
+  "rows": {
+    "cases.json": 7,
+    "vectors.json": 1
+  },
+  "files": {
+    "cases.json": "e048e156e0ffa63add41efa6ed2fdc10422605057711372088bd8d44001f7f49",
+    "vectors.json": "a2e1b1093ba66ab9e2e6dafa00a9b685c0d8ed8c65c98e3775c59d5d8ae68429"
+  }
+}

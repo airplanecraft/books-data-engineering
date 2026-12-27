@@ -1,0 +1,17 @@
+{
+  "purpose": "internal desk reconciliation",
+  "role": "claims-desk",
+  "customer_export": false,
+  "parent": "desk-104/ch11-v1",
+  "rule": "ch12-v1",
+  "inputs": {
+    "answers.json": "aff323b7195bda69aa0f83fcfc52b73e4db8fd0cde0f0aa072d704f5f0e49e3a",
+    "lineage.json": "cb1350380ef5d678c42a886b7e2637fec8be441b8cbf8de6594547764026f541",
+    "revisions.json": "92c2ec533c9310ea3e711a2e6c9b2f8050a2016e7a3114afd54937655dba268f"
+  },
+  "supplement": {
+    "case.json": "d9b6a77e919bb49ce701b89f92208e7029207b308443410161a13115ebefb99d",
+    "events.json": "089c722dc69c1fa91181037fcf77968047fab9fbafcb4ef1825a5be6f154a913",
+    "notices.json": "9310f7a31070458c5f0ab71eeb1c2ad54531ecb63f678152a66b5d7285657517"
+  }
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "position": 1,
+    "key": "meter-7",
+    "event_at": "2026-11-05T10:02:00Z",
+    "arrived_at": "2026-11-05T10:02:00Z",
+    "rows": 4
+  },
+  {
+    "position": 2,
+    "key": "meter-7",
+    "event_at": "2026-11-05T10:12:00Z",
+    "arrived_at": "2026-11-05T10:12:00Z",
+    "rows": 1
+  },
+  {
+    "position": 3,
+    "key": "meter-7",
+    "event_at": "2026-11-05T10:04:00Z",
+    "arrived_at": "2026-11-05T10:14:00Z",
+    "rows": 3
+  },
+  {
+    "position": 4,
+    "key": "meter-7",
+    "event_at": "2026-11-05T10:10:00Z",
+    "arrived_at": "2026-11-05T10:15:00Z",
+    "rows": 2
+  }
+]

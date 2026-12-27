@@ -1,0 +1,26 @@
+[
+  {
+    "policy_id": "P-104",
+    "kind": "payment",
+    "status": "received",
+    "effective_at": "2026-11-01T00:00:00Z",
+    "known_at": "2026-11-01T08:00:00Z",
+    "source_id": "PAY-104"
+  },
+  {
+    "policy_id": "P-H201",
+    "kind": "renewal",
+    "status": "offered",
+    "effective_at": "2026-11-01T00:00:00Z",
+    "known_at": "2026-11-01T08:00:00Z",
+    "source_id": "REN-H201"
+  },
+  {
+    "policy_id": "P-H201",
+    "kind": "payment",
+    "status": "awaiting",
+    "effective_at": "2026-11-01T00:00:00Z",
+    "known_at": "2026-11-01T08:00:00Z",
+    "source_id": "BILL-H201"
+  }
+]

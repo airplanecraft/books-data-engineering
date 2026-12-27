@@ -1,0 +1,97 @@
+[
+  {
+    "case_id": "F500.1",
+    "path": [
+      "read:faq-current"
+    ],
+    "reasons": []
+  },
+  {
+    "case_id": "F507.1",
+    "path": [
+      "read:faq-current"
+    ],
+    "reasons": []
+  },
+  {
+    "case_id": "H201.1",
+    "path": [
+      "read:home-then"
+    ],
+    "reasons": []
+  },
+  {
+    "case_id": "H201.2",
+    "path": [
+      "read:home-now"
+    ],
+    "reasons": []
+  },
+  {
+    "case_id": "M301.1",
+    "path": [
+      "read:contract-conflict"
+    ],
+    "reasons": []
+  },
+  {
+    "case_id": "T104.1",
+    "path": [
+      "read:refund-then"
+    ],
+    "reasons": []
+  },
+  {
+    "case_id": "T104.1",
+    "path": [
+      "read:snapshot-A",
+      "read:snapshot-B"
+    ],
+    "reasons": []
+  },
+  {
+    "case_id": "T104.1",
+    "path": [
+      "read:snapshot-B",
+      "read:snapshot-A"
+    ],
+    "reasons": []
+  },
+  {
+    "case_id": "T104.2",
+    "path": [
+      "read:refund-now"
+    ],
+    "reasons": []
+  },
+  {
+    "case_id": "T104.2",
+    "path": [
+      "read:snapshot-A",
+      "read:103"
+    ],
+    "reasons": []
+  },
+  {
+    "case_id": "T104.2",
+    "path": [
+      "read:103",
+      "read:snapshot-A"
+    ],
+    "reasons": []
+  },
+  {
+    "case_id": "T105.1",
+    "path": [
+      "read:travel-paraphrase"
+    ],
+    "reasons": []
+  },
+  {
+    "case_id": "X401.1",
+    "path": [
+      "read:internal-denied"
+    ],
+    "reasons": []
+  }
+]

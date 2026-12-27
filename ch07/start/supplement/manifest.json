@@ -1,0 +1,12 @@
+{
+  "batch": "desk-104",
+  "version": "input-v1",
+  "rows": {
+    "records.json": 8,
+    "control.json": 1
+  },
+  "files": {
+    "control.json": "7eb7afdc48470abb781950a783df9b0e8e30cf430d265a71777860925ad5720a",
+    "records.json": "3880cdd29022b1c5998668a078da86dd3897c153904bcab99776951974d69417"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "batch": "desk-104",
+  "version": "ch14-v1",
+  "source": "ch13",
+  "rows": {
+    "corpus.json": 9,
+    "lineage.json": 1,
+    "metrics.json": 1,
+    "queries.json": 7,
+    "results.json": 7
+  },
+  "files": {
+    "corpus.json": "d31d8911dabf7105cfe20cf9f132dff76cda0a1a480869cb0d6692333cacb786",
+    "lineage.json": "577f4f69c3829a98dbd8c2c9ef492a2470fdaef131c8e59cdf89abde37b9a166",
+    "metrics.json": "c54ffa20f70e63b0aa15f5d3edb2ede9c435a33a624dc577212c046341dd6357",
+    "queries.json": "639f2142725b5fa4d65775a511547090a98a9374ac3e042da8f285afbdd5b941",
+    "results.json": "2d0e1d4b8350574a4ce848d681221a9657fbfc34e0895eb863278c6f6d72f3b6"
+  }
+}

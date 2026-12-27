@@ -1,0 +1,18 @@
+[
+  {
+    "candidate": "F501.1",
+    "reference": "F500.1",
+    "candidate_sha256": "c37a4dde27ee8c09ab401982995c13faca18ea886378df048d510b79f9c3b135",
+    "reference_sha256": "b9db31a0cac8433e787c3711d1f5c230cb4294a0d60cbea6a006bc7e69a6705a",
+    "decision": "duplicate",
+    "reason": "Both ask what starts the review."
+  },
+  {
+    "candidate": "F502.1",
+    "reference": "F507.1",
+    "candidate_sha256": "28aa6a41e46442eeeb0492a3dd7c3312ac6dc938f23d407954be7395ad9eea8f",
+    "reference_sha256": "75d30fc879b39273d56e1d655b2641b02e1e23c19ebc0f18f82bdef42d9f494a",
+    "decision": "duplicate",
+    "reason": "Both teach which evidence proves settlement."
+  }
+]

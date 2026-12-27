@@ -1,0 +1,29 @@
+[
+  {
+    "position": 101,
+    "arrived_at": "2026-11-05T10:00:00Z",
+    "effective_at": "2026-11-05T10:00:00Z",
+    "order_id": "TR-104",
+    "leg": "A",
+    "operation": "attach_photo",
+    "photo_id": "P-17"
+  },
+  {
+    "position": 102,
+    "arrived_at": "2026-11-05T10:00:00Z",
+    "effective_at": "2026-11-05T10:00:00Z",
+    "order_id": "TR-104",
+    "leg": "B",
+    "operation": "attach_photo",
+    "photo_id": "P-18"
+  },
+  {
+    "position": 103,
+    "arrived_at": "2026-11-05T10:05:00Z",
+    "effective_at": "2026-11-05T09:58:00Z",
+    "order_id": "TR-104",
+    "leg": "B",
+    "operation": "set_status",
+    "status": "settled"
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "number": 1,
+  "version": "feed-v1",
+  "after": [
+    "2026-11-05T09:59:59Z",
+    100
+  ],
+  "events": [
+    {
+      "position": 101,
+      "arrived_at": "2026-11-05T10:00:00Z",
+      "effective_at": "2026-11-05T10:00:00Z",
+      "order_id": "TR-104",
+      "leg": "A",
+      "operation": "attach_photo",
+      "photo_id": "P-17"
+    }
+  ],
+  "next": [
+    "2026-11-05T10:00:00Z",
+    101
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "batch": "desk-104",
+  "version": "ch16-policy-v1",
+  "source": "desk-policy",
+  "rows": {
+    "policy.json": 1
+  },
+  "files": {
+    "policy.json": "505099abc8574b874c1bf99eea8177fa6a5ea867b7ef01b04ec35fa322d1f4bf"
+  }
+}

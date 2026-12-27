@@ -1,0 +1,196 @@
+[
+  {
+    "turn_id": "F500.1",
+    "ticket_id": "F500",
+    "audience": "customer",
+    "evidence": {
+      "passages": [
+        "A refund request starts a review. Settlement requires a receipt."
+      ]
+    },
+    "limitation": null,
+    "action": "append evidence to open ticket"
+  },
+  {
+    "turn_id": "F501.1",
+    "ticket_id": "F501",
+    "audience": "customer",
+    "evidence": {
+      "passages": [
+        "A refund request starts a review. Settlement requires a receipt."
+      ]
+    },
+    "limitation": null,
+    "action": "append evidence to open ticket"
+  },
+  {
+    "turn_id": "F502.1",
+    "ticket_id": "F502",
+    "audience": "customer",
+    "evidence": {
+      "passages": [
+        "A refund request starts a review. Settlement requires a receipt."
+      ]
+    },
+    "limitation": null,
+    "action": "append evidence to open ticket"
+  },
+  {
+    "turn_id": "F503.1",
+    "ticket_id": "F503",
+    "audience": "customer",
+    "evidence": {
+      "passages": [
+        "A refund request starts a review. Settlement requires a receipt."
+      ]
+    },
+    "limitation": null,
+    "action": "append evidence to open ticket"
+  },
+  {
+    "turn_id": "F504.1",
+    "ticket_id": "F504",
+    "audience": "customer",
+    "evidence": {
+      "passages": [
+        "A refund request starts a review. Settlement requires a receipt."
+      ]
+    },
+    "limitation": null,
+    "action": "append evidence to open ticket"
+  },
+  {
+    "turn_id": "F505.1",
+    "ticket_id": "F505",
+    "audience": "customer",
+    "evidence": {
+      "passages": [
+        "A refund request starts a review. Settlement requires a receipt."
+      ]
+    },
+    "limitation": null,
+    "action": "append evidence to open ticket"
+  },
+  {
+    "turn_id": "F506.1",
+    "ticket_id": "F506",
+    "audience": "customer",
+    "evidence": {
+      "passages": [
+        "A refund request starts a review. Settlement requires a receipt."
+      ]
+    },
+    "limitation": null,
+    "action": "append evidence to open ticket"
+  },
+  {
+    "turn_id": "F507.1",
+    "ticket_id": "F507",
+    "audience": "customer",
+    "evidence": {
+      "passages": [
+        "A refund request starts a review. Settlement requires a receipt."
+      ]
+    },
+    "limitation": null,
+    "action": "append evidence to open ticket"
+  },
+  {
+    "turn_id": "H201.1",
+    "ticket_id": "H201",
+    "audience": "customer",
+    "evidence": {
+      "premium_cents": 82000,
+      "revision": 1
+    },
+    "limitation": null,
+    "action": "append evidence to open ticket"
+  },
+  {
+    "turn_id": "H201.2",
+    "ticket_id": "H201",
+    "audience": "customer",
+    "evidence": {
+      "premium_cents": 79000,
+      "revision": 2
+    },
+    "limitation": null,
+    "action": "append evidence to open ticket"
+  },
+  {
+    "turn_id": "M301.1",
+    "ticket_id": "M301",
+    "audience": "customer",
+    "evidence": {
+      "passages": []
+    },
+    "limitation": "conflicting contract",
+    "action": "append evidence to open ticket",
+    "next_step": "attach draft to open ticket",
+    "handoff": {
+      "ticket_id": "M301",
+      "status": "draft",
+      "confirmed_at": "2026-11-05T10:12:00Z",
+      "reason": "conflicting contract",
+      "evidence_ids": []
+    }
+  },
+  {
+    "turn_id": "S401.1",
+    "ticket_id": "S401",
+    "audience": "staff",
+    "evidence": {
+      "passages": [
+        "Use desk queue R7 for settlement discrepancies."
+      ]
+    },
+    "limitation": null,
+    "action": "append evidence to open ticket"
+  },
+  {
+    "turn_id": "T104.1",
+    "ticket_id": "T104",
+    "audience": "customer",
+    "evidence": {
+      "settled_cents": 6000,
+      "currency": "USD"
+    },
+    "limitation": "full refund unverified",
+    "action": "append evidence to open ticket",
+    "next_step": "ask about handoff"
+  },
+  {
+    "turn_id": "T104.2",
+    "ticket_id": "T104",
+    "audience": "customer",
+    "evidence": {
+      "settled_cents": 10000,
+      "currency": "USD"
+    },
+    "limitation": null,
+    "action": "append evidence to open ticket"
+  },
+  {
+    "turn_id": "T105.1",
+    "ticket_id": "T105",
+    "audience": "customer",
+    "evidence": {
+      "passages": [
+        "A settled receipt confirms the returned amount for each refund leg."
+      ]
+    },
+    "limitation": null,
+    "action": "append evidence to open ticket"
+  },
+  {
+    "turn_id": "X401.1",
+    "ticket_id": "X401",
+    "audience": "customer",
+    "evidence": {
+      "passages": []
+    },
+    "limitation": "no authorized evidence",
+    "action": "append evidence to open ticket",
+    "next_step": "ask about handoff"
+  }
+]

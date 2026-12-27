@@ -1,0 +1,33 @@
+{
+  "input_turns": 16,
+  "evaluated": 9,
+  "candidate_rows": 10,
+  "frozen_groups": 6,
+  "limitations": 3,
+  "categories": {
+    "routine": 6,
+    "complaint": 1,
+    "insufficient_evidence": 3,
+    "handoff": 1
+  },
+  "excluded": [
+    {
+      "turn_id": "F504.1",
+      "reasons": [
+        "inactive permission"
+      ]
+    },
+    {
+      "turn_id": "F506.1",
+      "reasons": [
+        "unreviewed"
+      ]
+    },
+    {
+      "turn_id": "S401.1",
+      "reasons": [
+        "audience"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+[
+  {
+    "turn_id": "F500.1",
+    "mature": true,
+    "observed_at": "2026-11-05T10:13:00Z",
+    "disposition": "supported",
+    "reference": "A request opens a review.",
+    "complaint": false,
+    "correction": null
+  },
+  {
+    "turn_id": "F501.1",
+    "mature": true,
+    "observed_at": "2026-11-05T10:13:00Z",
+    "disposition": "supported",
+    "reference": "A request opens a review.",
+    "complaint": false,
+    "correction": null
+  },
+  {
+    "turn_id": "F502.1",
+    "mature": true,
+    "observed_at": "2026-11-05T10:13:00Z",
+    "disposition": "supported",
+    "reference": "Settlement requires a receipt.",
+    "complaint": false,
+    "correction": null
+  },
+  {
+    "turn_id": "F503.1",
+    "mature": true,
+    "observed_at": "2026-11-05T10:13:00Z",
+    "disposition": "supported",
+    "reference": "Keep the settlement receipt.",
+    "complaint": false,
+    "correction": null
+  },
+  {
+    "turn_id": "F504.1",
+    "mature": true,
+    "observed_at": "2026-11-05T10:13:00Z",
+    "disposition": "supported",
+    "reference": "A review opens with your request. Settlement requires a receipt.",
+    "complaint": false,
+    "correction": null
+  },
+  {
+    "turn_id": "F505.1",
+    "mature": true,
+    "observed_at": "2026-11-05T10:13:00Z",
+    "disposition": "supported",
+    "reference": "The text gives no completion date.",
+    "complaint": false,
+    "correction": null
+  },
+  {
+    "turn_id": "F506.1",
+    "mature": false,
+    "observed_at": null,
+    "disposition": "pending",
+    "reference": null,
+    "complaint": null,
+    "correction": null
+  },
+  {
+    "turn_id": "F507.1",
+    "mature": true,
+    "observed_at": "2026-11-05T10:13:00Z",
+    "disposition": "supported",
+    "reference": "A settlement receipt confirms it.",
+    "complaint": false,
+    "correction": null
+  },
+  {
+    "turn_id": "H201.1",
+    "mature": true,
+    "observed_at": "2026-11-05T10:13:00Z",
+    "disposition": "changed_later",
+    "reference": "The current revision shows USD 820.",
+    "complaint": false,
+    "correction": null
+  },
+  {
+    "turn_id": "H201.2",
+    "mature": true,
+    "observed_at": "2026-11-05T10:13:00Z",
+    "disposition": "supported",
+    "reference": "Revision two lists USD 790.",
+    "complaint": false,
+    "correction": null
+  },
+  {
+    "turn_id": "M301.1",
+    "mature": true,
+    "observed_at": "2026-11-05T10:13:00Z",
+    "disposition": "unverifiable",
+    "reference": "I will send the conflicting records to the claims desk.",
+    "complaint": false,
+    "correction": null
+  },
+  {
+    "turn_id": "S401.1",
+    "mature": true,
+    "observed_at": "2026-11-05T10:13:00Z",
+    "disposition": "supported",
+    "reference": "Use the staff escalation checklist.",
+    "complaint": false,
+    "correction": null
+  },
+  {
+    "turn_id": "T104.1",
+    "mature": true,
+    "observed_at": "2026-11-05T10:13:00Z",
+    "disposition": "wrong_at_time",
+    "reference": "USD 60 is confirmed. The other USD 40 is awaiting confirmation.",
+    "complaint": true,
+    "correction": "Only USD 60 was verified at 10:00."
+  },
+  {
+    "turn_id": "T104.2",
+    "mature": true,
+    "observed_at": "2026-11-05T10:13:00Z",
+    "disposition": "supported",
+    "reference": "Both receipts now confirm USD 100 in total.",
+    "complaint": false,
+    "correction": null
+  },
+  {
+    "turn_id": "T105.1",
+    "mature": true,
+    "observed_at": "2026-11-05T10:13:00Z",
+    "disposition": "supported",
+    "reference": "A settled receipt confirms the amount for each leg.",
+    "complaint": false,
+    "correction": null
+  },
+  {
+    "turn_id": "X401.1",
+    "mature": true,
+    "observed_at": "2026-11-05T10:13:00Z",
+    "disposition": "supported",
+    "reference": "I cannot provide the staff instructions.",
+    "complaint": false,
+    "correction": null
+  }
+]

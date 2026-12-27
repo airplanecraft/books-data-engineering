@@ -1,0 +1,23 @@
+[
+  {
+    "case_id": "SUB-17",
+    "leg": "email",
+    "rev": 2,
+    "status": "deleted",
+    "amount_cents": 0
+  },
+  {
+    "case_id": "TR-104",
+    "leg": "A",
+    "rev": 1,
+    "status": "settled",
+    "amount_cents": 6000
+  },
+  {
+    "case_id": "TR-104",
+    "leg": "B",
+    "rev": 2,
+    "status": "settled",
+    "amount_cents": 4000
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "batch": "desk-104",
+  "version": "ch09-sample-v1",
+  "source": "supplement",
+  "rows": {
+    "events.json": 3
+  },
+  "files": {
+    "events.json": "d521b8f61dbf5335d028cde3d421e23b51005a2d7d1cf986ab34bc99ba32bd18"
+  }
+}

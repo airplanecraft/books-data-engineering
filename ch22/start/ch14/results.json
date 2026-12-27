@@ -1,0 +1,107 @@
+[
+  {
+    "query_id": "travel-paraphrase",
+    "lexical": [],
+    "vector": [
+      "travel-terms/v1/p1/0:67"
+    ],
+    "hits": [
+      {
+        "chunk_id": "travel-terms/v1/p1/0:67",
+        "doc_id": "travel-terms",
+        "version": 1,
+        "page": 1,
+        "start": 0,
+        "end": 67,
+        "text": "A settled receipt confirms the returned amount for each refund leg."
+      }
+    ],
+    "reason": null
+  },
+  {
+    "query_id": "faq-current",
+    "lexical": [
+      "refund-faq/v2/p1/16:80"
+    ],
+    "vector": [
+      "refund-faq/v2/p1/16:80"
+    ],
+    "hits": [
+      {
+        "chunk_id": "refund-faq/v2/p1/16:80",
+        "doc_id": "refund-faq",
+        "version": 2,
+        "page": 1,
+        "start": 16,
+        "end": 80,
+        "text": "A refund request starts a review. Settlement requires a receipt."
+      }
+    ],
+    "reason": null
+  },
+  {
+    "query_id": "premium-now",
+    "lexical": [
+      "home-terms/v2/p1/38:48",
+      "home-terms/v2/p1/5:20"
+    ],
+    "vector": [
+      "home-terms/v2/p1/38:48",
+      "home-terms/v2/p1/21:37"
+    ],
+    "hits": [
+      {
+        "chunk_id": "home-terms/v2/p1/38:48",
+        "doc_id": "home-terms",
+        "version": 2,
+        "page": 1,
+        "start": 38,
+        "end": 48,
+        "text": "USD 790.00"
+      }
+    ],
+    "reason": null
+  },
+  {
+    "query_id": "premium-then",
+    "lexical": [],
+    "vector": [],
+    "hits": [],
+    "reason": "no matching eligible source"
+  },
+  {
+    "query_id": "internal-denied",
+    "lexical": [],
+    "vector": [],
+    "hits": [],
+    "reason": "no authorized evidence"
+  },
+  {
+    "query_id": "internal-allowed",
+    "lexical": [
+      "desk-manual/v1/p1/16:63"
+    ],
+    "vector": [
+      "desk-manual/v1/p1/16:63"
+    ],
+    "hits": [
+      {
+        "chunk_id": "desk-manual/v1/p1/16:63",
+        "doc_id": "desk-manual",
+        "version": 1,
+        "page": 1,
+        "start": 16,
+        "end": 63,
+        "text": "Use desk queue R7 for settlement discrepancies."
+      }
+    ],
+    "reason": null
+  },
+  {
+    "query_id": "contract-conflict",
+    "lexical": [],
+    "vector": [],
+    "hits": [],
+    "reason": "conflicting contract"
+  }
+]

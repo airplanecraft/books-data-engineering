@@ -1,0 +1,1 @@
+At 10:00 only the in-transit scan had reached the desk. The agent's claim of delivery was unsupported. The 10:20 reviewer can confirm delivery at 09:58. Keep the earlier card frozen and put the later scan in the review.

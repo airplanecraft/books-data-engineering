@@ -1,0 +1,23 @@
+{
+  "batch": "desk-104",
+  "day": "2026-11-05",
+  "tasks": [
+    "capture",
+    "validate",
+    "package"
+  ],
+  "baseline": [
+    {
+      "key": "travel",
+      "rows": 1
+    },
+    {
+      "key": "home",
+      "rows": 2
+    },
+    {
+      "key": "motor",
+      "rows": 1
+    }
+  ]
+}

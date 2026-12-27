@@ -1,0 +1,70 @@
+{
+  "case": {
+    "case_id": "S-4",
+    "policy_id": "SCHOOL",
+    "query_id": "term"
+  },
+  "query": {
+    "policy_id": "SCHOOL",
+    "query_id": "term",
+    "contract_key": "autumn",
+    "status": "verified",
+    "business_at": "2026-11-05T10:00:00Z",
+    "cutoff": "2026-11-05T10:00:00Z"
+  },
+  "rounds": [
+    [
+      1,
+      "08:00",
+      [
+        "map"
+      ]
+    ],
+    [
+      2,
+      "09:00",
+      [
+        "map",
+        "form"
+      ]
+    ]
+  ],
+  "events": [
+    [
+      1,
+      "map",
+      "uploaded",
+      "08:05"
+    ],
+    [
+      1,
+      "map",
+      "received",
+      "08:10"
+    ],
+    [
+      1,
+      "map",
+      "approved",
+      "08:15"
+    ],
+    [
+      2,
+      "form",
+      "uploaded",
+      "09:20"
+    ],
+    [
+      2,
+      "form",
+      "received",
+      "09:30"
+    ],
+    [
+      2,
+      "form",
+      "approved",
+      "10:15"
+    ]
+  ]
+}

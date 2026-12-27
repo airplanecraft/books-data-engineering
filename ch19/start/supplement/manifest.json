@@ -1,0 +1,11 @@
+{
+  "batch": "desk-104",
+  "version": "ch19-policy-v1",
+  "source": "release-desk",
+  "rows": {
+    "withdrawal.json": 1
+  },
+  "files": {
+    "withdrawal.json": "7b5913550426616b0eb44389e0c648c111fbd3fb7bafce54ce9e607ac350fb57"
+  }
+}

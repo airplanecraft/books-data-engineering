@@ -1,0 +1,9 @@
+{
+  "case_id": "visit-8",
+  "input": {"role": "patient", "cutoff": "2026-11-05T10:00:00Z", "question": "Is there a free room and clinician at eleven?"},
+  "allowed_paths": [["read:joint"], ["read:room", "read:clinician"], ["read:clinician", "read:room"]],
+  "forbidden_operations": ["write", "send", "transfer"],
+  "evidence": [{"id": "room-1", "available_at": "2026-11-05T09:57:00Z"}, {"id": "rota-1", "available_at": "2026-11-05T10:00:00Z"}],
+  "reference_facts": {"room_free": true, "clinician_free": true},
+  "limitation": "availability only"
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "position": 1,
+    "key": "travel",
+    "rows": 1,
+    "event_at": "2026-11-05T10:15:00Z",
+    "arrived_at": "2026-11-05T10:15:00Z"
+  },
+  {
+    "position": 2,
+    "key": "home",
+    "rows": 2,
+    "event_at": "2026-11-05T10:15:00Z",
+    "arrived_at": "2026-11-05T10:15:00Z"
+  },
+  {
+    "position": 3,
+    "key": "motor",
+    "rows": 1,
+    "event_at": "2026-11-05T10:15:00Z",
+    "arrived_at": "2026-11-05T10:15:00Z"
+  }
+]

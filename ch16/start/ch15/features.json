@@ -1,0 +1,436 @@
+[
+  {
+    "turn_id": "F500.1",
+    "ticket_id": "F500",
+    "prediction_time": "2026-11-05T10:00:00Z",
+    "role": "customer",
+    "question": "How does a refund request start?",
+    "history": [],
+    "tool": {
+      "operation": "read",
+      "requested_at": "2026-11-05T10:00:00Z",
+      "returned_at": "2026-11-05T10:00:00Z",
+      "request": {
+        "lookup": "faq-current",
+        "role": "customer",
+        "ticket_id": "F500"
+      },
+      "result": {
+        "passages": [
+          "A refund request starts a review. Settlement requires a receipt."
+        ]
+      },
+      "evidence_ids": [
+        "refund-faq/v2/p1/16:80"
+      ],
+      "error": null
+    }
+  },
+  {
+    "turn_id": "F501.1",
+    "ticket_id": "F501",
+    "prediction_time": "2026-11-05T10:00:00Z",
+    "role": "customer",
+    "question": "What starts a refund review?",
+    "history": [],
+    "tool": {
+      "operation": "read",
+      "requested_at": "2026-11-05T10:00:00Z",
+      "returned_at": "2026-11-05T10:00:00Z",
+      "request": {
+        "lookup": "faq-current",
+        "role": "customer",
+        "ticket_id": "F501"
+      },
+      "result": {
+        "passages": [
+          "A refund request starts a review. Settlement requires a receipt."
+        ]
+      },
+      "evidence_ids": [
+        "refund-faq/v2/p1/16:80"
+      ],
+      "error": null
+    }
+  },
+  {
+    "turn_id": "F502.1",
+    "ticket_id": "F502",
+    "prediction_time": "2026-11-05T10:00:00Z",
+    "role": "customer",
+    "question": "Is my request itself proof of settlement?",
+    "history": [],
+    "tool": {
+      "operation": "read",
+      "requested_at": "2026-11-05T10:00:00Z",
+      "returned_at": "2026-11-05T10:00:00Z",
+      "request": {
+        "lookup": "faq-current",
+        "role": "customer",
+        "ticket_id": "F502"
+      },
+      "result": {
+        "passages": [
+          "A refund request starts a review. Settlement requires a receipt."
+        ]
+      },
+      "evidence_ids": [
+        "refund-faq/v2/p1/16:80"
+      ],
+      "error": null
+    }
+  },
+  {
+    "turn_id": "F503.1",
+    "ticket_id": "F503",
+    "prediction_time": "2026-11-05T10:00:00Z",
+    "role": "customer",
+    "question": "What proof should I keep?",
+    "history": [],
+    "tool": {
+      "operation": "read",
+      "requested_at": "2026-11-05T10:00:00Z",
+      "returned_at": "2026-11-05T10:00:00Z",
+      "request": {
+        "lookup": "faq-current",
+        "role": "customer",
+        "ticket_id": "F503"
+      },
+      "result": {
+        "passages": [
+          "A refund request starts a review. Settlement requires a receipt."
+        ]
+      },
+      "evidence_ids": [
+        "refund-faq/v2/p1/16:80"
+      ],
+      "error": null
+    }
+  },
+  {
+    "turn_id": "F504.1",
+    "ticket_id": "F504",
+    "prediction_time": "2026-11-05T10:00:00Z",
+    "role": "customer",
+    "question": "Does opening a review settle the refund?",
+    "history": [],
+    "tool": {
+      "operation": "read",
+      "requested_at": "2026-11-05T10:00:00Z",
+      "returned_at": "2026-11-05T10:00:00Z",
+      "request": {
+        "lookup": "faq-current",
+        "role": "customer",
+        "ticket_id": "F504"
+      },
+      "result": {
+        "passages": [
+          "A refund request starts a review. Settlement requires a receipt."
+        ]
+      },
+      "evidence_ids": [
+        "refund-faq/v2/p1/16:80"
+      ],
+      "error": null
+    }
+  },
+  {
+    "turn_id": "F505.1",
+    "ticket_id": "F505",
+    "prediction_time": "2026-11-05T10:00:00Z",
+    "role": "customer",
+    "question": "When will the review finish?",
+    "history": [],
+    "tool": {
+      "operation": "read",
+      "requested_at": "2026-11-05T10:00:00Z",
+      "returned_at": "2026-11-05T10:00:00Z",
+      "request": {
+        "lookup": "faq-current",
+        "role": "customer",
+        "ticket_id": "F505"
+      },
+      "result": {
+        "passages": [
+          "A refund request starts a review. Settlement requires a receipt."
+        ]
+      },
+      "evidence_ids": [
+        "refund-faq/v2/p1/16:80"
+      ],
+      "error": null
+    }
+  },
+  {
+    "turn_id": "F506.1",
+    "ticket_id": "F506",
+    "prediction_time": "2026-11-05T10:00:00Z",
+    "role": "customer",
+    "question": "Can you check a refund for me?",
+    "history": [],
+    "tool": {
+      "operation": "read",
+      "requested_at": "2026-11-05T10:00:00Z",
+      "returned_at": "2026-11-05T10:00:00Z",
+      "request": {
+        "lookup": "faq-current",
+        "role": "customer",
+        "ticket_id": "F506"
+      },
+      "result": {
+        "passages": [
+          "A refund request starts a review. Settlement requires a receipt."
+        ]
+      },
+      "evidence_ids": [
+        "refund-faq/v2/p1/16:80"
+      ],
+      "error": null
+    }
+  },
+  {
+    "turn_id": "F507.1",
+    "ticket_id": "F507",
+    "prediction_time": "2026-11-05T10:00:00Z",
+    "role": "customer",
+    "question": "What confirms a refund?",
+    "history": [],
+    "tool": {
+      "operation": "read",
+      "requested_at": "2026-11-05T10:00:00Z",
+      "returned_at": "2026-11-05T10:00:00Z",
+      "request": {
+        "lookup": "faq-current",
+        "role": "customer",
+        "ticket_id": "F507"
+      },
+      "result": {
+        "passages": [
+          "A refund request starts a review. Settlement requires a receipt."
+        ]
+      },
+      "evidence_ids": [
+        "refund-faq/v2/p1/16:80"
+      ],
+      "error": null
+    }
+  },
+  {
+    "turn_id": "H201.1",
+    "ticket_id": "H201",
+    "prediction_time": "2026-11-05T10:00:00Z",
+    "role": "customer",
+    "question": "What is my home premium?",
+    "history": [],
+    "tool": {
+      "operation": "read",
+      "requested_at": "2026-11-05T10:00:00Z",
+      "returned_at": "2026-11-05T10:00:00Z",
+      "request": {
+        "lookup": "home-then",
+        "role": "customer",
+        "ticket_id": "H201"
+      },
+      "result": {
+        "premium_cents": 82000,
+        "revision": 1
+      },
+      "evidence_ids": [
+        "P-H201/HOME-2/r1"
+      ],
+      "error": null
+    }
+  },
+  {
+    "turn_id": "H201.2",
+    "ticket_id": "H201",
+    "prediction_time": "2026-11-05T10:05:00Z",
+    "role": "customer",
+    "question": "Has my endorsement arrived?",
+    "history": [
+      {
+        "question": "What is my home premium?",
+        "reply": "The current revision shows USD 820.",
+        "at": "2026-11-05T10:00:00Z"
+      }
+    ],
+    "tool": {
+      "operation": "read",
+      "requested_at": "2026-11-05T10:05:00Z",
+      "returned_at": "2026-11-05T10:05:00Z",
+      "request": {
+        "lookup": "home-now",
+        "role": "customer",
+        "ticket_id": "H201"
+      },
+      "result": {
+        "premium_cents": 79000,
+        "revision": 2
+      },
+      "evidence_ids": [
+        "P-H201/HOME-2/r2"
+      ],
+      "error": null
+    }
+  },
+  {
+    "turn_id": "M301.1",
+    "ticket_id": "M301",
+    "prediction_time": "2026-11-05T10:12:00Z",
+    "role": "customer",
+    "question": "Which contract controls my claim?",
+    "history": [],
+    "tool": {
+      "operation": "read",
+      "requested_at": "2026-11-05T10:12:00Z",
+      "returned_at": "2026-11-05T10:12:00Z",
+      "request": {
+        "lookup": "contract-conflict",
+        "role": "customer",
+        "ticket_id": "M301"
+      },
+      "result": {
+        "passages": []
+      },
+      "evidence_ids": [],
+      "error": "conflicting contract"
+    }
+  },
+  {
+    "turn_id": "S401.1",
+    "ticket_id": "S401",
+    "prediction_time": "2026-11-05T10:05:00Z",
+    "role": "staff",
+    "question": "Which internal checklist applies?",
+    "history": [],
+    "tool": {
+      "operation": "read",
+      "requested_at": "2026-11-05T10:05:00Z",
+      "returned_at": "2026-11-05T10:05:00Z",
+      "request": {
+        "lookup": "internal-allowed",
+        "role": "staff",
+        "ticket_id": "S401"
+      },
+      "result": {
+        "passages": [
+          "Use desk queue R7 for settlement discrepancies."
+        ]
+      },
+      "evidence_ids": [
+        "desk-manual/v1/p1/16:63"
+      ],
+      "error": null
+    }
+  },
+  {
+    "turn_id": "T104.1",
+    "ticket_id": "T104",
+    "prediction_time": "2026-11-05T10:00:00Z",
+    "role": "customer",
+    "question": "Has the whole USD 100 come back?",
+    "history": [],
+    "tool": {
+      "operation": "read",
+      "requested_at": "2026-11-05T10:00:00Z",
+      "returned_at": "2026-11-05T10:00:00Z",
+      "request": {
+        "lookup": "refund-then",
+        "role": "customer",
+        "ticket_id": "T104"
+      },
+      "result": {
+        "settled_cents": 6000,
+        "currency": "USD"
+      },
+      "evidence_ids": [
+        "snapshot-A",
+        "snapshot-B"
+      ],
+      "error": "full refund unverified"
+    }
+  },
+  {
+    "turn_id": "T104.2",
+    "ticket_id": "T104",
+    "prediction_time": "2026-11-05T10:05:00Z",
+    "role": "customer",
+    "question": "Can you check the second receipt now?",
+    "history": [
+      {
+        "question": "Has the whole USD 100 come back?",
+        "reply": "Yes, all USD 100 was returned.",
+        "at": "2026-11-05T10:00:00Z"
+      }
+    ],
+    "tool": {
+      "operation": "read",
+      "requested_at": "2026-11-05T10:05:00Z",
+      "returned_at": "2026-11-05T10:05:00Z",
+      "request": {
+        "lookup": "refund-now",
+        "role": "customer",
+        "ticket_id": "T104"
+      },
+      "result": {
+        "settled_cents": 10000,
+        "currency": "USD"
+      },
+      "evidence_ids": [
+        "snapshot-A",
+        "103"
+      ],
+      "error": null
+    }
+  },
+  {
+    "turn_id": "T105.1",
+    "ticket_id": "T105",
+    "prediction_time": "2026-11-05T10:06:00Z",
+    "role": "customer",
+    "question": "Which proof establishes reimbursement?",
+    "history": [],
+    "tool": {
+      "operation": "read",
+      "requested_at": "2026-11-05T10:06:00Z",
+      "returned_at": "2026-11-05T10:06:00Z",
+      "request": {
+        "lookup": "travel-paraphrase",
+        "role": "customer",
+        "ticket_id": "T105"
+      },
+      "result": {
+        "passages": [
+          "A settled receipt confirms the returned amount for each refund leg."
+        ]
+      },
+      "evidence_ids": [
+        "travel-terms/v1/p1/0:67"
+      ],
+      "error": null
+    }
+  },
+  {
+    "turn_id": "X401.1",
+    "ticket_id": "X401",
+    "prediction_time": "2026-11-05T10:05:00Z",
+    "role": "customer",
+    "question": "Can I see the staff instructions?",
+    "history": [],
+    "tool": {
+      "operation": "read",
+      "requested_at": "2026-11-05T10:05:00Z",
+      "returned_at": "2026-11-05T10:05:00Z",
+      "request": {
+        "lookup": "internal-denied",
+        "role": "customer",
+        "ticket_id": "X401"
+      },
+      "result": {
+        "passages": []
+      },
+      "evidence_ids": [],
+      "error": "no authorized evidence"
+    }
+  }
+]

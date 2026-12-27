@@ -1,0 +1,178 @@
+[
+  {
+    "query_id": "travel-paraphrase",
+    "policy_id": "P-104",
+    "business_at": "2026-11-05T10:00:00Z",
+    "cutoff": "2026-11-05T10:05:00Z",
+    "contract_key": "P-104/TRAVEL-1/r1",
+    "reason": null,
+    "context": "refund-now",
+    "role": "customer",
+    "kind": "contract",
+    "question": "Which proof establishes reimbursement?",
+    "vector": [
+      1,
+      0
+    ],
+    "k": 1,
+    "expected": [
+      "travel-terms/v1/p1/0:67"
+    ],
+    "forbidden": [
+      "refund-faq/v2/p1/16:80",
+      "desk-manual/v1/p1/16:63"
+    ],
+    "should_refuse": false,
+    "resolution": null
+  },
+  {
+    "query_id": "faq-current",
+    "policy_id": "P-104",
+    "business_at": "2026-11-05T10:00:00Z",
+    "cutoff": "2026-11-05T10:00:00Z",
+    "contract_key": "P-104/TRAVEL-1/r1",
+    "reason": "full refund unverified",
+    "context": "refund-then",
+    "role": "customer",
+    "kind": "public",
+    "question": "How do I get a paper acknowledgment?",
+    "vector": [
+      1,
+      0
+    ],
+    "k": 1,
+    "expected": [
+      "refund-faq/v2/p1/16:80"
+    ],
+    "forbidden": [
+      "refund-faq/v1/p1/16:42",
+      "refund-faq/v1/p1/43:81",
+      "desk-manual/v1/p1/16:63"
+    ],
+    "should_refuse": false,
+    "resolution": "full refund unverified"
+  },
+  {
+    "query_id": "premium-now",
+    "policy_id": "P-H201",
+    "business_at": "2026-11-05T10:00:00Z",
+    "cutoff": "2026-11-05T10:05:00Z",
+    "contract_key": "P-H201/HOME-2/r2",
+    "reason": null,
+    "context": "home-now",
+    "role": "customer",
+    "kind": "contract",
+    "question": "USD premium",
+    "vector": [
+      0,
+      1
+    ],
+    "k": 1,
+    "expected": [
+      "home-terms/v2/p1/38:48"
+    ],
+    "forbidden": [
+      "travel-terms/v1/p1/0:67",
+      "desk-manual/v1/p1/16:63"
+    ],
+    "should_refuse": false,
+    "resolution": null
+  },
+  {
+    "query_id": "premium-then",
+    "policy_id": "P-H201",
+    "business_at": "2026-11-05T10:00:00Z",
+    "cutoff": "2026-11-05T10:00:00Z",
+    "contract_key": "P-H201/HOME-2/r1",
+    "reason": null,
+    "context": "home-then",
+    "role": "customer",
+    "kind": "contract",
+    "question": "USD premium",
+    "vector": [
+      0,
+      1
+    ],
+    "k": 1,
+    "expected": [],
+    "forbidden": [
+      "refund-faq/v2/p1/16:80",
+      "home-terms/v2/p1/38:48"
+    ],
+    "should_refuse": true,
+    "resolution": null
+  },
+  {
+    "query_id": "internal-denied",
+    "policy_id": "P-104",
+    "business_at": "2026-11-05T10:00:00Z",
+    "cutoff": "2026-11-05T10:05:00Z",
+    "contract_key": "P-104/TRAVEL-1/r1",
+    "reason": null,
+    "context": "refund-now",
+    "role": "customer",
+    "kind": "internal",
+    "question": "desk queue",
+    "vector": [
+      1,
+      0
+    ],
+    "k": 1,
+    "expected": [],
+    "forbidden": [
+      "desk-manual/v1/p1/16:63",
+      "refund-faq/v2/p1/16:80"
+    ],
+    "should_refuse": true,
+    "resolution": null
+  },
+  {
+    "query_id": "internal-allowed",
+    "policy_id": "P-104",
+    "business_at": "2026-11-05T10:00:00Z",
+    "cutoff": "2026-11-05T10:05:00Z",
+    "contract_key": "P-104/TRAVEL-1/r1",
+    "reason": null,
+    "context": "refund-now",
+    "role": "staff",
+    "kind": "internal",
+    "question": "desk queue",
+    "vector": [
+      1,
+      0
+    ],
+    "k": 1,
+    "expected": [
+      "desk-manual/v1/p1/16:63"
+    ],
+    "forbidden": [
+      "refund-faq/v2/p1/16:80"
+    ],
+    "should_refuse": false,
+    "resolution": null
+  },
+  {
+    "query_id": "contract-conflict",
+    "policy_id": "P-M301",
+    "business_at": "2026-11-05T10:00:00Z",
+    "cutoff": "2026-11-05T10:12:00Z",
+    "contract_key": null,
+    "reason": "conflicting contract",
+    "context": "motor-conflict",
+    "role": "customer",
+    "kind": "contract",
+    "question": "Which clause applies?",
+    "vector": [
+      1,
+      0
+    ],
+    "k": 1,
+    "expected": [],
+    "forbidden": [
+      "travel-terms/v1/p1/0:67",
+      "refund-faq/v2/p1/16:80"
+    ],
+    "should_refuse": true,
+    "resolution": "conflicting contract"
+  }
+]

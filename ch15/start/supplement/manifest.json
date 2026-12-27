@@ -1,0 +1,17 @@
+{
+  "batch": "desk-104",
+  "version": "ch15-supplement-v1",
+  "source": "synthetic-desk",
+  "rows": {
+    "access.json": 14,
+    "dialogue.json": 16,
+    "outcomes.json": 1,
+    "tickets.json": 14
+  },
+  "files": {
+    "access.json": "4f9c4372b570b9cab7944130f8227c7f821f3d7205e0ddccde9bc4ef93ede301",
+    "dialogue.json": "913fe1194a1d45dd650c4058959fccf0faa20f406aac42ef19bac875e89469eb",
+    "outcomes.json": "a4d65212a7978ad06adc1c404a431d6f38cd3b38b336ae3ba9de742e813b2b08",
+    "tickets.json": "8544a2552c761adc0c113fe37f6c9608eb37d42afa8758c46735ebe76fd34464"
+  }
+}

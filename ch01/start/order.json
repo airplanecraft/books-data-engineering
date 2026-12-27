@@ -1,0 +1,9 @@
+{
+  "order_id": "TR-104",
+  "requested": 100,
+  "currency": "USD",
+  "receipts": [
+    {"leg": "A", "amount": 60, "status": "settled"},
+    {"leg": "B", "amount": 40, "status": "accepted"}
+  ]
+}

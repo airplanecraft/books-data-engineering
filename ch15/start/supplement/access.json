@@ -1,0 +1,86 @@
+[
+  {
+    "ticket_id": "T104",
+    "purpose": "supervised-training",
+    "granted_at": "2026-11-05T09:00:00Z",
+    "revoked_at": null
+  },
+  {
+    "ticket_id": "T105",
+    "purpose": "supervised-training",
+    "granted_at": "2026-11-05T09:00:00Z",
+    "revoked_at": null
+  },
+  {
+    "ticket_id": "H201",
+    "purpose": "supervised-training",
+    "granted_at": "2026-11-05T09:00:00Z",
+    "revoked_at": null
+  },
+  {
+    "ticket_id": "M301",
+    "purpose": "supervised-training",
+    "granted_at": "2026-11-05T09:00:00Z",
+    "revoked_at": null
+  },
+  {
+    "ticket_id": "X401",
+    "purpose": "supervised-training",
+    "granted_at": "2026-11-05T09:00:00Z",
+    "revoked_at": null
+  },
+  {
+    "ticket_id": "S401",
+    "purpose": "supervised-training",
+    "granted_at": "2026-11-05T09:00:00Z",
+    "revoked_at": null
+  },
+  {
+    "ticket_id": "F500",
+    "purpose": "supervised-training",
+    "granted_at": "2026-11-05T09:00:00Z",
+    "revoked_at": null
+  },
+  {
+    "ticket_id": "F501",
+    "purpose": "supervised-training",
+    "granted_at": "2026-11-05T09:00:00Z",
+    "revoked_at": null
+  },
+  {
+    "ticket_id": "F502",
+    "purpose": "supervised-training",
+    "granted_at": "2026-11-05T09:00:00Z",
+    "revoked_at": null
+  },
+  {
+    "ticket_id": "F503",
+    "purpose": "supervised-training",
+    "granted_at": "2026-11-05T09:00:00Z",
+    "revoked_at": null
+  },
+  {
+    "ticket_id": "F504",
+    "purpose": "supervised-training",
+    "granted_at": "2026-11-05T09:00:00Z",
+    "revoked_at": "2026-11-05T10:14:00Z"
+  },
+  {
+    "ticket_id": "F505",
+    "purpose": "supervised-training",
+    "granted_at": "2026-11-05T09:00:00Z",
+    "revoked_at": null
+  },
+  {
+    "ticket_id": "F506",
+    "purpose": "supervised-training",
+    "granted_at": "2026-11-05T09:00:00Z",
+    "revoked_at": null
+  },
+  {
+    "ticket_id": "F507",
+    "purpose": "supervised-training",
+    "granted_at": "2026-11-05T09:00:00Z",
+    "revoked_at": null
+  }
+]

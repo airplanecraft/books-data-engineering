@@ -1,0 +1,34 @@
+{
+  "batch": "desk-104",
+  "day": "2026-11-05",
+  "tasks": [
+    "capture",
+    "validate",
+    "package"
+  ],
+  "baseline": [
+    {
+      "key": "travel",
+      "rows": 1
+    },
+    {
+      "key": "home",
+      "rows": 2
+    },
+    {
+      "key": "motor",
+      "rows": 1
+    }
+  ],
+  "permissions": [
+    {
+      "role": "scheduler",
+      "purpose": "daily-run",
+      "starts": "2026-11-01T00:00:00Z",
+      "expires": "2026-12-01T00:00:00Z",
+      "withdrawn": null,
+      "order_id": null,
+      "subject": null
+    }
+  ]
+}

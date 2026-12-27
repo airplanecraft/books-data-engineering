@@ -1,0 +1,17 @@
+{
+  "release": "r1",
+  "version": "train-6fc5f342649d98c74e0d522ab7069e28f5cbf672a67ec5a0735381827f4f8995",
+  "train_sha256": "6fc5f342649d98c74e0d522ab7069e28f5cbf672a67ec5a0735381827f4f8995",
+  "rows": [
+    {
+      "line": 1,
+      "turn_id": "F503.1",
+      "group_key": "e0b7221ae665b66b4141c2fd09d6520d0862600d2e69d206e7396af15d77b46b"
+    },
+    {
+      "line": 2,
+      "turn_id": "F505.1",
+      "group_key": "ce37ecdc7489b6ca0090e1a9d54a42a27dbfebc2b078b9b1659d9b5b16d8136f"
+    }
+  ]
+}

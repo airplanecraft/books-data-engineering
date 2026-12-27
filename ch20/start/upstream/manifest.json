@@ -1,0 +1,41 @@
+{
+  "batch": "desk-104",
+  "version": "ch19-v1",
+  "source": "ch12+14+16+17+18",
+  "files": {
+    "baseline.json": "ce7b60e1edc52c7ae77b6ae3120e76d7d7db1d3ec20bb6ec170a6d77214d68ac",
+    "changes.json": "329478756f54c3a41de9862b06a2cc7f6bc9a7ce5c6cfe1b5f626621d769ebba",
+    "controlled/r1.json": "ae3e2bdf4e9e4917b69f1dcefedd9b229f516fa647ac83a7d8a02aa80acbc584",
+    "controlled/r2.json": "e54a4bfc5256c488cf3e781f0f59ec184ff2e4749e2b8d2f94135cc2677cc175",
+    "exports/r1/corpus.json": "d31d8911dabf7105cfe20cf9f132dff76cda0a1a480869cb0d6692333cacb786",
+    "exports/r1/eval.json": "7060ad9f254a5341ceebaa120e4900703262d3549f558b0265e0b93cd2c5afc3",
+    "exports/r1/facts.json": "f02d97eb4fc3488725db4fa9fdf37f44289f86558b5c2bc15b5fceba66a753e1",
+    "exports/r1/train.jsonl": "6fc5f342649d98c74e0d522ab7069e28f5cbf672a67ec5a0735381827f4f8995",
+    "exports/r2/corpus.json": "d31d8911dabf7105cfe20cf9f132dff76cda0a1a480869cb0d6692333cacb786",
+    "exports/r2/eval.json": "7060ad9f254a5341ceebaa120e4900703262d3549f558b0265e0b93cd2c5afc3",
+    "exports/r2/facts.json": "f02d97eb4fc3488725db4fa9fdf37f44289f86558b5c2bc15b5fceba66a753e1",
+    "exports/r2/train.jsonl": "1a75a35e2f64689767e04bccfb769d62c549505cdf28549f7637d215eacb2c54",
+    "initial.sql": "82463d6f8eca54248fdde1df7bcf1c828fdb07c0c20a05e61ea9f08e8548f424",
+    "permissions.json": "9d1beb271cdff9d80eee9cfcc4ea801ded53a73913ab69c0df7a3f1ff0f2034c",
+    "release-log.json": "cbd3a589a7209bb1335c92d79b219ae53919f8d9ac3369511dec7839df2ac3c9",
+    "run.json": "905ed2da62186220e5d1f3289158509997882cf3c3283047cd8da23e29907aec"
+  },
+  "rows": {
+    "baseline.json": 3,
+    "changes.json": 3,
+    "controlled/r1.json": 1,
+    "controlled/r2.json": 1,
+    "exports/r1/corpus.json": 9,
+    "exports/r1/eval.json": 9,
+    "exports/r1/facts.json": 10,
+    "exports/r1/train.jsonl": 2,
+    "exports/r2/corpus.json": 9,
+    "exports/r2/eval.json": 9,
+    "exports/r2/facts.json": 10,
+    "exports/r2/train.jsonl": 1,
+    "initial.sql": 1,
+    "permissions.json": 1,
+    "release-log.json": 1,
+    "run.json": 1
+  }
+}

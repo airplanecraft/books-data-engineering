@@ -1,0 +1,17 @@
+{
+  "batch": "desk-104",
+  "version": "ch10-sample-v1",
+  "source": "supplement",
+  "rows": {
+    "access.json": 1,
+    "aliases.json": 1,
+    "copies.json": 3,
+    "operations.json": 1
+  },
+  "files": {
+    "access.json": "f4ffbc893a3b073347ac9fe5859d1d41f1568c8092e36776f3588a3be3a1fab6",
+    "aliases.json": "7139faf1efacdc18e570a4cc9712b59272eb741e3b8a74f70fb2e6ef433a7457",
+    "copies.json": "d8ad442bd407f2852e19355c56257fd59592f9d539fd0fe1cfea76716b664872",
+    "operations.json": "d6723e85e95c782af19a447b43d178386caa70c9f703983d28f163a81c91f578"
+  }
+}

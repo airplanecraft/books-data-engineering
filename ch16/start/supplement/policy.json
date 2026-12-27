@@ -1,0 +1,32 @@
+{
+  "time_boundary": "2026-11-05T10:06:00Z",
+  "reserve_groups": [
+    "faq-500",
+    "restricted"
+  ],
+  "case_role": "customer",
+  "training_purpose": "supervised-training",
+  "evaluation_grant": {
+    "purpose": "internal-quality-evaluation",
+    "role": "quality-desk",
+    "granted_at": "2026-11-05T09:00:00Z",
+    "revoked_at": null,
+    "authorized_turns": [
+      "F500.1",
+      "F501.1",
+      "F502.1",
+      "F503.1",
+      "F504.1",
+      "F505.1",
+      "F506.1",
+      "F507.1",
+      "H201.1",
+      "H201.2",
+      "M301.1",
+      "T104.1",
+      "T104.2",
+      "T105.1",
+      "X401.1"
+    ]
+  }
+}

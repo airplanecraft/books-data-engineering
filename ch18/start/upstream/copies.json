@@ -1,0 +1,23 @@
+[
+  {
+    "copy": "desk-review",
+    "purpose": "review",
+    "retain_until": "2026-11-06T00:00:00Z",
+    "confirmed_at": null,
+    "disposition": "retain"
+  },
+  {
+    "copy": "local-training",
+    "purpose": "training",
+    "retain_until": "2026-11-06T00:00:00Z",
+    "confirmed_at": "2026-11-05T10:14:00Z",
+    "disposition": "confirmed removed"
+  },
+  {
+    "copy": "partner-export",
+    "purpose": "training",
+    "retain_until": "2026-11-06T00:00:00Z",
+    "confirmed_at": null,
+    "disposition": "unresolved"
+  }
+]

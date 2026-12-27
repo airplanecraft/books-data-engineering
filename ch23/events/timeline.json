@@ -1,0 +1,7 @@
+[
+  {"seq":1,"kind":"grant","training":["G8","G9","GA","GB"]},
+  {"seq":2,"kind":"withdraw","training":["GA"]},
+  {"seq":3,"kind":"supplement","page":"TER-5"},
+  {"seq":4,"kind":"late_label","ticket":"T1","label":"resolved","known_at":"day-3","question_at":"day-1"},
+  {"seq":5,"kind":"interrupt","after_table":"corpus"}
+]

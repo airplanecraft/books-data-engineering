@@ -1,0 +1,3 @@
+order_id,leg,amount_cents,status
+TR-104,A,6000,settled
+TR-104,B,4000,accepted

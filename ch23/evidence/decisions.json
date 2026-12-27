@@ -1,0 +1,16 @@
+{
+  "facts": [
+    {"order": "HB-8", "confirmed": 3100, "unconfirmed": 6300},
+    {"order": "HB-9", "confirmed": 2200, "unconfirmed": 0}
+  ],
+  "corpus": [
+    {"id": "TER-4", "contract":"C4", "audience":"public", "text":"A settlement receipt confirms the paid amount."},
+    {"id":"TER-5", "contract":"C4", "audience":"public", "text":"An accepted transfer can still await settlement."}
+  ],
+  "evaluation": [
+    {"ticket":"T1","group":"G8","question":"How much has come back?","question_at":"day-1","later_label":"resolved","label_known_at":"day-3","evidence":"TER-4","allowed_tool":"read_receipts","forbidden":"issue_payment"}
+  ],
+  "training": [
+    {"prompt":"Which contract applies?","completion":"Read the contract on the order."}
+  ]
+}

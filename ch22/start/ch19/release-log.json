@@ -1,0 +1,77 @@
+{
+  "failure": "interrupted after facts",
+  "after_rollback": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "held_reader": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "fresh_reader": [
+    10,
+    9,
+    9,
+    2
+  ],
+  "active": "r2",
+  "mixed": "rerun ch12: batch or rule mismatch",
+  "switchback": "denied",
+  "reasons": [
+    "train: denied F503.1"
+  ],
+  "old_store": false,
+  "new_store": true,
+  "external_copy": "unresolved: previous recipient has not confirmed deletion",
+  "inputs": {
+    "12": {
+      "version": "ch12-v1",
+      "files": {
+        "facts.json": "f02d97eb4fc3488725db4fa9fdf37f44289f86558b5c2bc15b5fceba66a753e1",
+        "lineage.json": "3611ac3de599bc4b8eafe338149482b3b0552bc0aa6f2962036548a29b73765e"
+      }
+    },
+    "14": {
+      "version": "ch14-v1",
+      "files": {
+        "corpus.json": "d31d8911dabf7105cfe20cf9f132dff76cda0a1a480869cb0d6692333cacb786",
+        "lineage.json": "577f4f69c3829a98dbd8c2c9ef492a2470fdaef131c8e59cdf89abde37b9a166",
+        "metrics.json": "c54ffa20f70e63b0aa15f5d3edb2ede9c435a33a624dc577212c046341dd6357",
+        "queries.json": "639f2142725b5fa4d65775a511547090a98a9374ac3e042da8f285afbdd5b941",
+        "results.json": "2d0e1d4b8350574a4ce848d681221a9657fbfc34e0895eb863278c6f6d72f3b6"
+      }
+    },
+    "16": {
+      "version": "ch16-v1",
+      "files": {
+        "candidates.json": "d9f1f5a5553cfa3c49cf2b12c3914f29a6228119b439d4f8189e6a41681e16c9",
+        "checks.json": "4963e6d1858089e624b33ae817abcaa7ee806e8c084d4c9765ad95932579d187",
+        "comparison.json": "b944785e6ae4ff5f0dea78cf95d000a4d33814be109bbe2038366202ddfa9fe9",
+        "coverage.json": "729d359ba701eed4fd61ca00d6989919f264af7a5a54cc9fbe1d26939c3c8946",
+        "eval.json": "7060ad9f254a5341ceebaa120e4900703262d3549f558b0265e0b93cd2c5afc3",
+        "holdout.json": "70b014f3fa383ef40bfb084abc29623448fe4ef2fe20b3fd308ca029633ea73e",
+        "lineage.json": "611aad7d1be4d07104fc1d39849b85473a358087d20f23e03d93234c359008ac"
+      }
+    },
+    "17": {
+      "version": "ch17-v1",
+      "files": {
+        "exclusions.json": "9d2e468da25dbe28504889ce61847deb364a9652b7d331a311cba5432870818d",
+        "lineage.json": "9a269b0b7503202b6bef12678d410a4680d0d6ad3e57c06fcbe1a26185bf24a4",
+        "permissions.json": "19fcaa265080203895c6e207598f198dd7d1a1f7357e4361d31b8ad91b0e9c10",
+        "train.jsonl": "6fc5f342649d98c74e0d522ab7069e28f5cbf672a67ec5a0735381827f4f8995"
+      }
+    },
+    "18": {
+      "version": "ch18-v1",
+      "files": {
+        "changes.json": "329478756f54c3a41de9862b06a2cc7f6bc9a7ce5c6cfe1b5f626621d769ebba",
+        "run.json": "905ed2da62186220e5d1f3289158509997882cf3c3283047cd8da23e29907aec"
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "P-104/TRAVEL-1": {
+    "original_end": null,
+    "known_at": "2026-11-01T00:00:00Z",
+    "premium_cents": 12000
+  },
+  "P-H201/HOME-1": {
+    "original_end": null,
+    "known_at": "2026-09-01T00:00:00Z",
+    "premium_cents": 78000
+  },
+  "P-H201/HOME-2": {
+    "original_end": null,
+    "known_at": "2026-11-01T00:00:00Z",
+    "premium_cents": 82000
+  },
+  "P-M301/MOTOR-1": {
+    "original_end": null,
+    "known_at": "2026-09-15T00:00:00Z",
+    "premium_cents": 106000
+  }
+}

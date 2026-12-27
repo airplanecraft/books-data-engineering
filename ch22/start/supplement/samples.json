@@ -1,0 +1,132 @@
+{
+  "desk-2b": {
+    "A refund request starts a review. Settlement requires a receipt.": [
+      0,
+      1
+    ],
+    "A settled receipt confirms the returned amount for each refund leg.": [
+      0,
+      1
+    ],
+    "Item": [
+      0,
+      1
+    ],
+    "Revised premium": [
+      0,
+      1
+    ],
+    "Home endorsement": [
+      -1,
+      1
+    ],
+    "USD 790.00": [
+      -2,
+      0
+    ],
+    "Use desk queue R7 for settlement discrepancies.": [
+      0,
+      1
+    ],
+    "A request starts a review.": [
+      0,
+      1
+    ],
+    "The desk sends a paper acknowledgment.": [
+      0,
+      1
+    ],
+    "Which proof establishes reimbursement?": [
+      0,
+      1
+    ],
+    "How do I get a paper acknowledgment?": [
+      0,
+      1
+    ],
+    "USD premium": [
+      -1,
+      0
+    ],
+    "desk queue": [
+      0,
+      1
+    ],
+    "Which clause applies?": [
+      0,
+      1
+    ]
+  },
+  "desk-3c": {
+    "A refund request starts a review. Settlement requires a receipt.": [
+      0,
+      0,
+      1
+    ],
+    "A settled receipt confirms the returned amount for each refund leg.": [
+      0,
+      0,
+      1
+    ],
+    "Item": [
+      0,
+      0,
+      1
+    ],
+    "Revised premium": [
+      0,
+      0,
+      1
+    ],
+    "Home endorsement": [
+      1,
+      0,
+      1
+    ],
+    "USD 790.00": [
+      2,
+      0,
+      0
+    ],
+    "Use desk queue R7 for settlement discrepancies.": [
+      0,
+      0,
+      1
+    ],
+    "A request starts a review.": [
+      0,
+      0,
+      1
+    ],
+    "The desk sends a paper acknowledgment.": [
+      0,
+      0,
+      1
+    ],
+    "Which proof establishes reimbursement?": [
+      0,
+      0,
+      1
+    ],
+    "How do I get a paper acknowledgment?": [
+      0,
+      0,
+      1
+    ],
+    "USD premium": [
+      1,
+      0,
+      0
+    ],
+    "desk queue": [
+      0,
+      0,
+      1
+    ],
+    "Which clause applies?": [
+      0,
+      0,
+      1
+    ]
+  }
+}

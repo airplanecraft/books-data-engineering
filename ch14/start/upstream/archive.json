@@ -1,0 +1,44 @@
+[
+  {
+    "chunk_id": "refund-faq/v1/p1/16:42",
+    "doc_id": "refund-faq",
+    "version": 1,
+    "kind": "public",
+    "roles": [
+      "customer",
+      "staff"
+    ],
+    "contract_key": null,
+    "valid_from": "2026-11-01T00:00:00Z",
+    "valid_to": "2026-11-05T09:00:00Z",
+    "known_at": "2026-11-01T00:00:00Z",
+    "heading": "Refund timing",
+    "page": 1,
+    "line": 2,
+    "column": null,
+    "start": 16,
+    "end": 42,
+    "text": "A request starts a review."
+  },
+  {
+    "chunk_id": "refund-faq/v1/p1/43:81",
+    "doc_id": "refund-faq",
+    "version": 1,
+    "kind": "public",
+    "roles": [
+      "customer",
+      "staff"
+    ],
+    "contract_key": null,
+    "valid_from": "2026-11-01T00:00:00Z",
+    "valid_to": "2026-11-05T09:00:00Z",
+    "known_at": "2026-11-01T00:00:00Z",
+    "heading": "Refund timing",
+    "page": 1,
+    "line": 3,
+    "column": null,
+    "start": 43,
+    "end": 81,
+    "text": "The desk sends a paper acknowledgment."
+  }
+]

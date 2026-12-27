@@ -1,0 +1,15 @@
+{
+  "batch": "desk-104",
+  "version": "ch11-v1",
+  "source": "ch10",
+  "rows": {
+    "answers.json": 7,
+    "lineage.json": 1,
+    "revisions.json": 7
+  },
+  "files": {
+    "answers.json": "aff323b7195bda69aa0f83fcfc52b73e4db8fd0cde0f0aa072d704f5f0e49e3a",
+    "lineage.json": "cb1350380ef5d678c42a886b7e2637fec8be441b8cbf8de6594547764026f541",
+    "revisions.json": "92c2ec533c9310ea3e711a2e6c9b2f8050a2016e7a3114afd54937655dba268f"
+  }
+}

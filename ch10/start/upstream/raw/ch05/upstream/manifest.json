@@ -1,0 +1,58 @@
+{
+  "files": {
+    "differences.csv": "43325e5682ec8c6649b94fb954befe3d1b77ee10baca7a1291ff8f83a4c9ad6f",
+    "source/customer_map.csv": "2e1bb57fb542f0d90aaedabfd8c6cc088a1094c30f197d9f6d66b223ff3008f7",
+    "source/manifest.json": "11a80fd15e4ff31449cd60a47bfa293567ed13a04c71b59eaf2d74efbed0346e",
+    "source/orders.csv": "e380be7bb18a4f3e720492e7084082d21093b40471a54169a077b1f89fc94e6f",
+    "source/receipts.csv": "92fb49d8f38a41804091011b490507240dc912c7153d69b3719d349ea433bc81",
+    "source/roles.csv": "825c3865cdc1130c4d06e783af55d89d75faec89e64188e5a34a1556f87c2642",
+    "source/source/customers.json": "1b484c1a35b8483ce097e00098dda49896ff9ae3d13048c4d681c88ae501b413",
+    "source/source/manifest.json": "0a4bb481a1210dc58cd899473440ac85805859d7aaa5e371689c6b6aedf71b5c",
+    "source/source/orders.csv": "e380be7bb18a4f3e720492e7084082d21093b40471a54169a077b1f89fc94e6f",
+    "source/source/receipts.csv": "92fb49d8f38a41804091011b490507240dc912c7153d69b3719d349ea433bc81"
+  },
+  "rule_version": "settled-v1",
+  "batch": "11a80fd15e4ff31449cd60a47bfa293567ed13a04c71b59eaf2d74efbed0346e",
+  "entries": {
+    "differences.csv": {
+      "source": "settled.sql",
+      "rows": 1
+    },
+    "source/customer_map.csv": {
+      "source": "customer_map.csv",
+      "rows": 3
+    },
+    "source/manifest.json": {
+      "source": "manifest.json",
+      "rows": null
+    },
+    "source/orders.csv": {
+      "source": "orders.csv",
+      "rows": 1
+    },
+    "source/receipts.csv": {
+      "source": "receipts.csv",
+      "rows": 2
+    },
+    "source/roles.csv": {
+      "source": "roles.csv",
+      "rows": 3
+    },
+    "source/source/customers.json": {
+      "source": "source/customers.json",
+      "rows": 3
+    },
+    "source/source/manifest.json": {
+      "source": "source/manifest.json",
+      "rows": null
+    },
+    "source/source/orders.csv": {
+      "source": "source/orders.csv",
+      "rows": 1
+    },
+    "source/source/receipts.csv": {
+      "source": "source/receipts.csv",
+      "rows": 2
+    }
+  }
+}

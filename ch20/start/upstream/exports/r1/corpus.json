@@ -1,0 +1,235 @@
+[
+  {
+    "chunk_id": "refund-faq/v2/p1/16:80",
+    "doc_id": "refund-faq",
+    "version": 2,
+    "kind": "public",
+    "roles": [
+      "customer",
+      "staff"
+    ],
+    "contract_key": null,
+    "valid_from": "2026-11-05T09:00:00Z",
+    "valid_to": null,
+    "known_at": "2026-11-05T09:00:00Z",
+    "heading": "Refund timing",
+    "page": 1,
+    "line": 2,
+    "column": null,
+    "start": 16,
+    "end": 80,
+    "text": "A refund request starts a review. Settlement requires a receipt.",
+    "vector": [
+      1,
+      0
+    ],
+    "encoder": "desk-fixed-2d-v1"
+  },
+  {
+    "chunk_id": "travel-terms/v1/p1/0:67",
+    "doc_id": "travel-terms",
+    "version": 1,
+    "kind": "contract",
+    "roles": [
+      "customer",
+      "staff"
+    ],
+    "contract_key": "P-104/TRAVEL-1/r1",
+    "valid_from": "2026-11-01T00:00:00Z",
+    "valid_to": null,
+    "known_at": "2026-11-01T00:00:00Z",
+    "heading": "Refund evidence",
+    "page": 1,
+    "line": 1,
+    "column": null,
+    "start": 0,
+    "end": 67,
+    "text": "A settled receipt confirms the returned amount for each refund leg.",
+    "vector": [
+      1,
+      0
+    ],
+    "encoder": "desk-fixed-2d-v1"
+  },
+  {
+    "chunk_id": "home-terms/v2/p1/0:4",
+    "doc_id": "home-terms",
+    "version": 2,
+    "kind": "contract",
+    "roles": [
+      "customer",
+      "staff"
+    ],
+    "contract_key": "P-H201/HOME-2/r2",
+    "valid_from": "2026-11-01T00:00:00Z",
+    "valid_to": null,
+    "known_at": "2026-11-05T10:04:00Z",
+    "heading": "Endorsement premium",
+    "page": 1,
+    "line": 1,
+    "column": 1,
+    "start": 0,
+    "end": 4,
+    "text": "Item",
+    "vector": [
+      1,
+      0
+    ],
+    "encoder": "desk-fixed-2d-v1"
+  },
+  {
+    "chunk_id": "home-terms/v2/p1/5:20",
+    "doc_id": "home-terms",
+    "version": 2,
+    "kind": "contract",
+    "roles": [
+      "customer",
+      "staff"
+    ],
+    "contract_key": "P-H201/HOME-2/r2",
+    "valid_from": "2026-11-01T00:00:00Z",
+    "valid_to": null,
+    "known_at": "2026-11-05T10:04:00Z",
+    "heading": "Endorsement premium",
+    "page": 1,
+    "line": 1,
+    "column": 2,
+    "start": 5,
+    "end": 20,
+    "text": "Revised premium",
+    "vector": [
+      1,
+      0
+    ],
+    "encoder": "desk-fixed-2d-v1"
+  },
+  {
+    "chunk_id": "home-terms/v2/p1/21:37",
+    "doc_id": "home-terms",
+    "version": 2,
+    "kind": "contract",
+    "roles": [
+      "customer",
+      "staff"
+    ],
+    "contract_key": "P-H201/HOME-2/r2",
+    "valid_from": "2026-11-01T00:00:00Z",
+    "valid_to": null,
+    "known_at": "2026-11-05T10:04:00Z",
+    "heading": "Endorsement premium",
+    "page": 1,
+    "line": 2,
+    "column": 1,
+    "start": 21,
+    "end": 37,
+    "text": "Home endorsement",
+    "vector": [
+      1,
+      1
+    ],
+    "encoder": "desk-fixed-2d-v1"
+  },
+  {
+    "chunk_id": "home-terms/v2/p1/38:48",
+    "doc_id": "home-terms",
+    "version": 2,
+    "kind": "contract",
+    "roles": [
+      "customer",
+      "staff"
+    ],
+    "contract_key": "P-H201/HOME-2/r2",
+    "valid_from": "2026-11-01T00:00:00Z",
+    "valid_to": null,
+    "known_at": "2026-11-05T10:04:00Z",
+    "heading": "Endorsement premium",
+    "page": 1,
+    "line": 2,
+    "column": 2,
+    "start": 38,
+    "end": 48,
+    "text": "USD 790.00",
+    "vector": [
+      0,
+      2
+    ],
+    "encoder": "desk-fixed-2d-v1"
+  },
+  {
+    "chunk_id": "desk-manual/v1/p1/16:63",
+    "doc_id": "desk-manual",
+    "version": 1,
+    "kind": "internal",
+    "roles": [
+      "staff"
+    ],
+    "contract_key": null,
+    "valid_from": "2026-11-01T00:00:00Z",
+    "valid_to": null,
+    "known_at": "2026-11-01T00:00:00Z",
+    "heading": "Refund timing",
+    "page": 1,
+    "line": 2,
+    "column": null,
+    "start": 16,
+    "end": 63,
+    "text": "Use desk queue R7 for settlement discrepancies.",
+    "vector": [
+      1,
+      0
+    ],
+    "encoder": "desk-fixed-2d-v1"
+  },
+  {
+    "chunk_id": "refund-faq/v1/p1/16:42",
+    "doc_id": "refund-faq",
+    "version": 1,
+    "kind": "public",
+    "roles": [
+      "customer",
+      "staff"
+    ],
+    "contract_key": null,
+    "valid_from": "2026-11-01T00:00:00Z",
+    "valid_to": "2026-11-05T09:00:00Z",
+    "known_at": "2026-11-01T00:00:00Z",
+    "heading": "Refund timing",
+    "page": 1,
+    "line": 2,
+    "column": null,
+    "start": 16,
+    "end": 42,
+    "text": "A request starts a review.",
+    "vector": [
+      1,
+      0
+    ],
+    "encoder": "desk-fixed-2d-v1"
+  },
+  {
+    "chunk_id": "refund-faq/v1/p1/43:81",
+    "doc_id": "refund-faq",
+    "version": 1,
+    "kind": "public",
+    "roles": [
+      "customer",
+      "staff"
+    ],
+    "contract_key": null,
+    "valid_from": "2026-11-01T00:00:00Z",
+    "valid_to": "2026-11-05T09:00:00Z",
+    "known_at": "2026-11-01T00:00:00Z",
+    "heading": "Refund timing",
+    "page": 1,
+    "line": 3,
+    "column": null,
+    "start": 43,
+    "end": 81,
+    "text": "The desk sends a paper acknowledgment.",
+    "vector": [
+      1,
+      0
+    ],
+    "encoder": "desk-fixed-2d-v1"
+  }
+]

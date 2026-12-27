@@ -1,0 +1,10 @@
+CREATE TABLE baseline(key VARCHAR, rows INTEGER);
+INSERT INTO baseline VALUES ('travel', 1);
+INSERT INTO baseline VALUES ('home', 2);
+INSERT INTO baseline VALUES ('motor', 1);
+CREATE TABLE facts(release VARCHAR, position INTEGER, payload VARCHAR);
+CREATE TABLE corpus(release VARCHAR, position INTEGER, payload VARCHAR);
+CREATE TABLE eval(release VARCHAR, position INTEGER, payload VARCHAR);
+CREATE TABLE train(release VARCHAR, position INTEGER, payload VARCHAR);
+CREATE TABLE active(release VARCHAR);
+INSERT INTO active VALUES ('r0');

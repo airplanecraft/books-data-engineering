@@ -1,0 +1,4 @@
+invoice_id,line_number,item
+I-1,1,case
+I-1,2,cable
+I-2,1,adapter

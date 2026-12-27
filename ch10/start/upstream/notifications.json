@@ -1,0 +1,58 @@
+[
+  {
+    "event_id": "snapshot-A",
+    "case_id": "TR-104",
+    "leg": "A",
+    "rev": 1,
+    "status": "settled",
+    "amount_cents": 6000
+  },
+  {
+    "event_id": "snapshot-B",
+    "case_id": "TR-104",
+    "leg": "B",
+    "rev": 1,
+    "status": "accepted",
+    "amount_cents": 4000
+  },
+  {
+    "event_id": "103",
+    "case_id": "TR-104",
+    "leg": "B",
+    "rev": 2,
+    "status": "settled",
+    "amount_cents": 4000
+  },
+  {
+    "event_id": "103",
+    "case_id": "TR-104",
+    "leg": "B",
+    "rev": 2,
+    "status": "settled",
+    "amount_cents": 4000
+  },
+  {
+    "event_id": "sub-1",
+    "case_id": "SUB-17",
+    "leg": "email",
+    "rev": 1,
+    "status": "active",
+    "amount_cents": 0
+  },
+  {
+    "event_id": "sub-2",
+    "case_id": "SUB-17",
+    "leg": "email",
+    "rev": 2,
+    "status": "deleted",
+    "amount_cents": 0
+  },
+  {
+    "event_id": "sub-1-late",
+    "case_id": "SUB-17",
+    "leg": "email",
+    "rev": 1,
+    "status": "active",
+    "amount_cents": 0
+  }
+]

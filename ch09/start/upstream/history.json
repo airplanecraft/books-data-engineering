@@ -1,0 +1,38 @@
+[
+  {
+    "policy_id": "P-104",
+    "valid_from": "2026-11-01T00:00:00Z",
+    "valid_to": null,
+    "term_key": "TRAVEL-1",
+    "coverage_cents": 500000,
+    "source_id": "P-104",
+    "version_key": "P-104/TRAVEL-1"
+  },
+  {
+    "policy_id": "P-H201",
+    "valid_from": "2026-09-01T00:00:00Z",
+    "valid_to": "2026-11-01T00:00:00Z",
+    "term_key": "HOME-1",
+    "coverage_cents": 8000000,
+    "source_id": "P-H201",
+    "version_key": "P-H201/HOME-1"
+  },
+  {
+    "policy_id": "P-H201",
+    "valid_from": "2026-11-01T00:00:00Z",
+    "valid_to": null,
+    "term_key": "HOME-2",
+    "coverage_cents": 9000000,
+    "source_id": "END-H201-1",
+    "version_key": "P-H201/HOME-2"
+  },
+  {
+    "policy_id": "P-M301",
+    "valid_from": "2026-09-15T00:00:00Z",
+    "valid_to": null,
+    "term_key": "MOTOR-1",
+    "coverage_cents": 12000000,
+    "source_id": "P-M301",
+    "version_key": "P-M301/MOTOR-1"
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "batch": "harbor-02",
+  "contract": "C4",
+  "required_pages": ["TER-4", "TER-5"],
+  "orders": [{"order":"HB-8","requested":9400,"contract":"C4"},{"order":"HB-9","requested":2200,"contract":"C4"}],
+  "receipts": [
+    {"id":"R8A","order":"HB-8","state":"settled","cents":3100},
+    {"id":"R9A","order":"HB-9","state":"settled","cents":2200},
+    {"id":"R8A","order":"HB-8","state":"settled","cents":3100},
+    {"id":"R8B","order":"HB-8","state":"accepted","cents":6300}
+  ],
+  "pages": [{"id":"TER-4","contract":"C4","audience":"public","text":"A settlement receipt confirms the paid amount."},{"id":"OPS-1","contract":"C4","audience":"staff","text":"Escalate mismatched references to operations."}],
+  "tickets": [
+    {"id":"T1","group":"G8","family":"refund-progress","split":"holdout","question":"How much has come back?","answer":"Read the settled receipts.","page":"TER-4","reviewed":true},
+    {"id":"T2","group":"G8","family":"refund-progress","split":"candidate","question":"What amount came back?","answer":"Read the settled receipts.","page":"TER-4","reviewed":true},
+    {"id":"T3","group":"G9","family":"refund-progress","split":"candidate","question":"How much was returned?","answer":"Read the settled receipts.","page":"TER-4","reviewed":true},
+    {"id":"T4","group":"GA","family":"accepted-meaning","split":"candidate","question":"Is an accepted transfer final?","answer":"Wait for a settlement receipt.","page":"TER-5","reviewed":true},
+    {"id":"T5","group":"GB","family":"policy-source","split":"candidate","question":"Which contract applies?","answer":"Read the contract on the order.","page":"TER-4","reviewed":true}
+  ]
+}

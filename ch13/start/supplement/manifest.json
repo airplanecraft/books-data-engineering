@@ -1,0 +1,15 @@
+{
+  "batch": "desk-104",
+  "version": "ch13-sample-v1",
+  "source": "supplement",
+  "rows": {
+    "documents.json": 6,
+    "release.json": 1,
+    "withdrawals.json": 1
+  },
+  "files": {
+    "documents.json": "84549ce8a83f1bb3915e7bde00505d07be406150b75bb8d25b447d8195cd3861",
+    "release.json": "067ffe0216654a646b0792ca497a972e9411e1e0cd250adab479fa27e71b7f86",
+    "withdrawals.json": "5f9b8cc7176c8269079c507825e5cdfbf40b513341aed7d9413438e1c399dec2"
+  }
+}

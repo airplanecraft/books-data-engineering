@@ -1,0 +1,2 @@
+{"audience":"public","contract":"C4","id":"TER-4","text":"A settlement receipt confirms the paid amount."}
+{"audience":"public","contract":"C4","id":"TER-5","text":"An accepted transfer can still await settlement."}

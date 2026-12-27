@@ -1,0 +1,30 @@
+{
+  "version": "train-6fc5f342649d98c74e0d522ab7069e28f5cbf672a67ec5a0735381827f4f8995",
+  "train_sha256": "6fc5f342649d98c74e0d522ab7069e28f5cbf672a67ec5a0735381827f4f8995",
+  "rows": [
+    {
+      "line": 1,
+      "turn_id": "F503.1",
+      "group_key": "e0b7221ae665b66b4141c2fd09d6520d0862600d2e69d206e7396af15d77b46b"
+    },
+    {
+      "line": 2,
+      "turn_id": "F505.1",
+      "group_key": "ce37ecdc7489b6ca0090e1a9d54a42a27dbfebc2b078b9b1659d9b5b16d8136f"
+    }
+  ],
+  "as_of": "2026-11-05T10:15:00Z",
+  "parents": {
+    "candidates.json": "d9f1f5a5553cfa3c49cf2b12c3914f29a6228119b439d4f8189e6a41681e16c9",
+    "checks.json": "4963e6d1858089e624b33ae817abcaa7ee806e8c084d4c9765ad95932579d187",
+    "comparison.json": "b944785e6ae4ff5f0dea78cf95d000a4d33814be109bbe2038366202ddfa9fe9",
+    "coverage.json": "729d359ba701eed4fd61ca00d6989919f264af7a5a54cc9fbe1d26939c3c8946",
+    "eval.json": "7060ad9f254a5341ceebaa120e4900703262d3549f558b0265e0b93cd2c5afc3",
+    "holdout.json": "70b014f3fa383ef40bfb084abc29623448fe4ef2fe20b3fd308ca029633ea73e",
+    "lineage.json": "611aad7d1be4d07104fc1d39849b85473a358087d20f23e03d93234c359008ac"
+  },
+  "policy": {
+    "decisions.json": "06e0408bc1156f7de294c0917988bc9c3adb05cc18d600bc8c0f75ed9c7d1a55",
+    "withdrawals.json": "73b2e4e153448c68c208e6baf2c060f210130144d8bdbd4d42e66ff5635f5f11"
+  }
+}

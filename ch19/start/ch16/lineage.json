@@ -1,0 +1,21 @@
+{
+  "as_of": "2026-11-05T10:15:00Z",
+  "role": "quality-desk",
+  "customer_export": false,
+  "training_text_fields": [
+    "prompt",
+    "completion"
+  ],
+  "time_boundary": "2026-11-05T10:06:00Z",
+  "parents": {
+    "cards.json": "29615896b29b27cf081f7047b847619e8c27925d450bc7c9234ed53dfeaca953",
+    "events.json": "09cbe293b7bad40dd413092e99eaea0115e0e4b97eb53f7680ecc8507059d7f7",
+    "features.json": "84db44f677bd4578de2c7007a595b38c9598232df532f16151ce84bcf1d2a580",
+    "groups.json": "bc0ef468200c7546b77508bdc5d238cff662e59f0f26e37f7deaf80ee035c0de",
+    "lineage.json": "d6f02248492019bece31a2719a4d2d0c40b518aba093c2792f2fea4a3d7226cf",
+    "review.json": "4ab9b74639a68cb9f6fddacc1071b0ffb0469a0f62fc3b8f4dcd8765381b75d0"
+  },
+  "policy": {
+    "policy.json": "505099abc8574b874c1bf99eea8177fa6a5ea867b7ef01b04ec35fa322d1f4bf"
+  }
+}

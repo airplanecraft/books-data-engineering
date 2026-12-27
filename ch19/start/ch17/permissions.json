@@ -1,0 +1,50 @@
+{
+  "as_of": "2026-11-05T10:15:00Z",
+  "groups": {
+    "6954e945267f3d2e53c840c86835d5ca49f4291ee9bf3b337f7f5b93e47ef357": {
+      "purpose": "supervised-training",
+      "granted_at": "2026-11-05T09:00:00Z",
+      "revoked_at": null
+    },
+    "71aedbd32626055e7e8e2ba44d8a2b312f6b00aa2fca781adb29a7f942cde923": {
+      "purpose": "supervised-training",
+      "granted_at": "2026-11-05T09:00:00Z",
+      "revoked_at": null
+    },
+    "2ddbf3f05f0dbe038ab1043e5b657b39fa88fbe34a475e2441afa8478fc678d8": {
+      "purpose": "supervised-training",
+      "granted_at": "2026-11-05T09:00:00Z",
+      "revoked_at": null
+    },
+    "e0b7221ae665b66b4141c2fd09d6520d0862600d2e69d206e7396af15d77b46b": {
+      "purpose": "supervised-training",
+      "granted_at": "2026-11-05T09:00:00Z",
+      "revoked_at": null
+    },
+    "ce37ecdc7489b6ca0090e1a9d54a42a27dbfebc2b078b9b1659d9b5b16d8136f": {
+      "purpose": "supervised-training",
+      "granted_at": "2026-11-05T09:00:00Z",
+      "revoked_at": null
+    },
+    "a542e00e6f075c57479b60c11c0831141be10ede45434baae47462e54d28a15d": {
+      "purpose": "supervised-training",
+      "granted_at": "2026-11-05T09:00:00Z",
+      "revoked_at": null
+    },
+    "e3b6640c727eb6ae9b8095c46a7fc2d466c758a99de3398bed2fd76f4d839409": {
+      "purpose": "supervised-training",
+      "granted_at": "2026-11-05T09:00:00Z",
+      "revoked_at": null
+    },
+    "9b4a7b17c24b8784c96b6be6d70ddb11b52822e48050118869a3e941e1d30bf2": {
+      "purpose": "supervised-training",
+      "granted_at": "2026-11-05T09:00:00Z",
+      "revoked_at": null
+    },
+    "cc04a32047e19d038f05ad6bd0f0a7fc6ec6f4886f7a86b32dce31ace9757de7": {
+      "purpose": "supervised-training",
+      "granted_at": "2026-11-05T09:00:00Z",
+      "revoked_at": null
+    }
+  }
+}

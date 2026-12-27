@@ -1,0 +1,17 @@
+{
+  "batch": "desk-104",
+  "version": "ch11-sample-v1",
+  "source": "supplement",
+  "rows": {
+    "amendments.json": 3,
+    "ledger.json": 3,
+    "queries.json": 7,
+    "registry.json": 1
+  },
+  "files": {
+    "amendments.json": "47343308d02afedc2e6449a59e655e971c1b1f1d142511d589e21109ca443e2c",
+    "ledger.json": "caab2b24fd19c60df6b557b883ecde0d64374c456501c8cfa81e196683c6398f",
+    "queries.json": "8eea0790d8d0d47f28da7d084f804d42e1eeda2b2e558489ca9bdd10a112bebd",
+    "registry.json": "a4df580ea681c3cc697a3b788feaeb841e7bd5f7e5da83bba707f03817f75efd"
+  }
+}

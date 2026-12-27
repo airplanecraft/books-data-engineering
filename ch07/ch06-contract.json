@@ -1,0 +1,21 @@
+{
+  "batch": "refund-06",
+  "files": [
+    "events.json",
+    "receipts.csv",
+    "source/customer_map.csv",
+    "source/manifest.json",
+    "source/orders.csv",
+    "source/receipts.csv",
+    "source/roles.csv",
+    "source/source/customers.json",
+    "source/source/manifest.json",
+    "source/source/orders.csv",
+    "source/source/receipts.csv",
+    "supplement/manifest.json",
+    "supplement/page-1.json",
+    "supplement/page-2.json",
+    "supplement/page-3.json",
+    "supplement/snapshot.json"
+  ]
+}

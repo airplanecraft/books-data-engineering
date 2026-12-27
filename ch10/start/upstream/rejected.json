@@ -1,0 +1,9 @@
+[
+  {
+    "type": "application",
+    "id": "APP-209",
+    "policy_id": null,
+    "application_type": "renewal",
+    "reason": "policy reference missing"
+  }
+]

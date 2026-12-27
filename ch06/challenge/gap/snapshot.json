@@ -1,0 +1,12 @@
+{
+  "batch": "refund-06",
+  "feed_version": "feed-v1",
+  "end_position": 100,
+  "cursor": [
+    "2026-11-05T09:59:59Z",
+    100
+  ],
+  "feed_end": 103,
+  "page_count": 3,
+  "upstream_manifest": "11a80fd15e4ff31449cd60a47bfa293567ed13a04c71b59eaf2d74efbed0346e"
+}

@@ -1,0 +1,65 @@
+[
+  {
+    "event_id": "E1",
+    "case_id": "CL-301",
+    "notice": "N7",
+    "version": 1,
+    "item": "photo",
+    "event": "uploaded",
+    "at": "2026-11-05T09:15:00Z"
+  },
+  {
+    "event_id": "E2",
+    "case_id": "CL-301",
+    "notice": "N7",
+    "version": 1,
+    "item": "photo",
+    "event": "received",
+    "at": "2026-11-05T09:17:00Z"
+  },
+  {
+    "event_id": "E3",
+    "case_id": "CL-301",
+    "notice": "N7",
+    "version": 1,
+    "item": "photo",
+    "event": "approved",
+    "at": "2026-11-05T09:23:00Z"
+  },
+  {
+    "event_id": "E4",
+    "case_id": "CL-301",
+    "notice": "N7",
+    "version": 2,
+    "item": "estimate",
+    "event": "uploaded",
+    "at": "2026-11-05T09:44:00Z"
+  },
+  {
+    "event_id": "E5",
+    "case_id": "CL-301",
+    "notice": "N7",
+    "version": 2,
+    "item": "estimate",
+    "event": "received",
+    "at": "2026-11-05T09:49:00Z"
+  },
+  {
+    "event_id": "E6",
+    "case_id": "CL-301",
+    "notice": "N7",
+    "version": 2,
+    "item": "statement",
+    "event": "uploaded",
+    "at": "2026-11-05T09:56:00Z"
+  },
+  {
+    "event_id": "E7",
+    "case_id": "CL-301",
+    "notice": "N7",
+    "version": 2,
+    "item": "estimate",
+    "event": "approved",
+    "at": "2026-11-05T10:04:00Z"
+  }
+]

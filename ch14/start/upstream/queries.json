@@ -1,0 +1,58 @@
+[
+  {
+    "query_id": "refund-then",
+    "policy_id": "P-104",
+    "business_at": "2026-11-05T10:00:00Z",
+    "cutoff": "2026-11-05T10:00:00Z",
+    "contract_key": "P-104/TRAVEL-1/r1",
+    "reason": "full refund unverified"
+  },
+  {
+    "query_id": "refund-now",
+    "policy_id": "P-104",
+    "business_at": "2026-11-05T10:00:00Z",
+    "cutoff": "2026-11-05T10:05:00Z",
+    "contract_key": "P-104/TRAVEL-1/r1",
+    "reason": null
+  },
+  {
+    "query_id": "home-then",
+    "policy_id": "P-H201",
+    "business_at": "2026-11-05T10:00:00Z",
+    "cutoff": "2026-11-05T10:00:00Z",
+    "contract_key": "P-H201/HOME-2/r1",
+    "reason": null
+  },
+  {
+    "query_id": "home-now",
+    "policy_id": "P-H201",
+    "business_at": "2026-11-05T10:00:00Z",
+    "cutoff": "2026-11-05T10:05:00Z",
+    "contract_key": "P-H201/HOME-2/r2",
+    "reason": null
+  },
+  {
+    "query_id": "motor-then",
+    "policy_id": "P-M301",
+    "business_at": "2026-11-05T10:00:00Z",
+    "cutoff": "2026-11-05T10:00:00Z",
+    "contract_key": "P-M301/MOTOR-1/r1",
+    "reason": null
+  },
+  {
+    "query_id": "motor-conflict",
+    "policy_id": "P-M301",
+    "business_at": "2026-11-05T10:00:00Z",
+    "cutoff": "2026-11-05T10:12:00Z",
+    "contract_key": null,
+    "reason": "conflicting contract"
+  },
+  {
+    "query_id": "unknown",
+    "policy_id": "P-999",
+    "business_at": "2026-11-05T10:00:00Z",
+    "cutoff": "2026-11-05T10:05:00Z",
+    "contract_key": null,
+    "reason": "missing contract"
+  }
+]

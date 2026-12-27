@@ -1,0 +1,13 @@
+{
+  "batch": "desk-104",
+  "version": "ch12-v1",
+  "source": "ch11",
+  "rows": {
+    "facts.json": 10,
+    "lineage.json": 1
+  },
+  "files": {
+    "facts.json": "f02d97eb4fc3488725db4fa9fdf37f44289f86558b5c2bc15b5fceba66a753e1",
+    "lineage.json": "3611ac3de599bc4b8eafe338149482b3b0552bc0aa6f2962036548a29b73765e"
+  }
+}

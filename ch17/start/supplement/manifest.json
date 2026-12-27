@@ -1,0 +1,13 @@
+{
+  "batch": "desk-104",
+  "source": "training-desk",
+  "version": "ch17-policy-v1",
+  "rows": {
+    "decisions.json": 2,
+    "withdrawals.json": 1
+  },
+  "files": {
+    "decisions.json": "06e0408bc1156f7de294c0917988bc9c3adb05cc18d600bc8c0f75ed9c7d1a55",
+    "withdrawals.json": "73b2e4e153448c68c208e6baf2c060f210130144d8bdbd4d42e66ff5635f5f11"
+  }
+}

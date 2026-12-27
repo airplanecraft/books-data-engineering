@@ -1,0 +1,30 @@
+[
+  {
+    "position": 4,
+    "key": "motor",
+    "event_at": "2026-11-05T10:23:00Z",
+    "arrived_at": "2026-11-05T10:23:00Z",
+    "rows": 3
+  },
+  {
+    "position": 5,
+    "key": "home",
+    "event_at": "2026-11-05T10:21:00Z",
+    "arrived_at": "2026-11-05T10:24:00Z",
+    "rows": 2
+  },
+  {
+    "position": 6,
+    "key": "travel",
+    "event_at": "2026-11-05T10:18:00Z",
+    "arrived_at": "2026-11-05T10:25:00Z",
+    "rows": 1
+  },
+  {
+    "position": 7,
+    "key": "home",
+    "event_at": "2026-11-05T10:25:00Z",
+    "arrived_at": "2026-11-05T10:26:00Z",
+    "rows": 2
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "version_key": "P-H201/HOME-2",
+    "known_at": "2026-11-05T10:04:00Z",
+    "revision": 2,
+    "premium_cents": 79000,
+    "source_id": "ADJ-H201-2"
+  },
+  {
+    "version_key": "P-M301/MOTOR-1",
+    "known_at": "2026-11-05T10:12:00Z",
+    "revision": 2,
+    "premium_cents": 104000,
+    "source_id": "ADJ-M301-A"
+  },
+  {
+    "version_key": "P-M301/MOTOR-1",
+    "known_at": "2026-11-05T10:12:00Z",
+    "revision": 2,
+    "premium_cents": 108000,
+    "source_id": "ADJ-M301-B"
+  }
+]

@@ -1,0 +1,48 @@
+[
+  {
+    "type": "payment",
+    "id": "PAY-104",
+    "policy_id": "P-104",
+    "order_id": "TR-104",
+    "payer_id": "81",
+    "amount_cents": 10000,
+    "currency": "USD"
+  },
+  {
+    "type": "application",
+    "id": "APP-104",
+    "policy_id": "P-104",
+    "order_id": "TR-104",
+    "application_type": "issued_policy_surrender"
+  },
+  {
+    "type": "application",
+    "id": "APP-M301",
+    "policy_id": "P-M301",
+    "application_type": "motor_claim"
+  },
+  {
+    "order_id": "TR-104",
+    "leg": "A",
+    "amount_cents": 6000,
+    "status": "settled",
+    "type": "refund",
+    "id": "TR-104-A",
+    "policy_id": "P-104",
+    "currency": "USD",
+    "effective_at": null,
+    "arrived_at": null
+  },
+  {
+    "order_id": "TR-104",
+    "leg": "B",
+    "amount_cents": 4000,
+    "status": "settled",
+    "type": "refund",
+    "id": "TR-104-B",
+    "policy_id": "P-104",
+    "currency": "USD",
+    "effective_at": "2026-11-05T09:58:00Z",
+    "arrived_at": "2026-11-05T10:05:00Z"
+  }
+]

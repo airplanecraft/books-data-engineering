@@ -1,0 +1,22 @@
+[
+  {
+    "case_id": "CL-301",
+    "notice": "N7",
+    "version": 1,
+    "issued_at": "2026-11-05T09:10:00Z",
+    "items": [
+      "photo"
+    ]
+  },
+  {
+    "case_id": "CL-301",
+    "notice": "N7",
+    "version": 2,
+    "issued_at": "2026-11-05T09:40:00Z",
+    "items": [
+      "photo",
+      "estimate",
+      "statement"
+    ]
+  }
+]

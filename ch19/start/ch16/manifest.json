@@ -1,0 +1,23 @@
+{
+  "batch": "desk-104",
+  "version": "ch16-v1",
+  "source": "ch15+policy",
+  "rows": {
+    "candidates.json": 10,
+    "checks.json": 13,
+    "comparison.json": 9,
+    "coverage.json": 1,
+    "eval.json": 9,
+    "holdout.json": 6,
+    "lineage.json": 1
+  },
+  "files": {
+    "candidates.json": "d9f1f5a5553cfa3c49cf2b12c3914f29a6228119b439d4f8189e6a41681e16c9",
+    "checks.json": "4963e6d1858089e624b33ae817abcaa7ee806e8c084d4c9765ad95932579d187",
+    "comparison.json": "b944785e6ae4ff5f0dea78cf95d000a4d33814be109bbe2038366202ddfa9fe9",
+    "coverage.json": "729d359ba701eed4fd61ca00d6989919f264af7a5a54cc9fbe1d26939c3c8946",
+    "eval.json": "7060ad9f254a5341ceebaa120e4900703262d3549f558b0265e0b93cd2c5afc3",
+    "holdout.json": "70b014f3fa383ef40bfb084abc29623448fe4ef2fe20b3fd308ca029633ea73e",
+    "lineage.json": "611aad7d1be4d07104fc1d39849b85473a358087d20f23e03d93234c359008ac"
+  }
+}

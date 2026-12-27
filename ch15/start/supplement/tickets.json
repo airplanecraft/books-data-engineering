@@ -1,0 +1,86 @@
+[
+  {
+    "ticket_id": "T104",
+    "group_id": "travel-104",
+    "role": "customer",
+    "holdout": false
+  },
+  {
+    "ticket_id": "T105",
+    "group_id": "travel-104",
+    "role": "customer",
+    "holdout": false
+  },
+  {
+    "ticket_id": "H201",
+    "group_id": "home-201",
+    "role": "customer",
+    "holdout": true
+  },
+  {
+    "ticket_id": "M301",
+    "group_id": "motor-301",
+    "role": "customer",
+    "holdout": true
+  },
+  {
+    "ticket_id": "X401",
+    "group_id": "restricted",
+    "role": "customer",
+    "holdout": false
+  },
+  {
+    "ticket_id": "S401",
+    "group_id": "restricted",
+    "role": "staff",
+    "holdout": false
+  },
+  {
+    "ticket_id": "F500",
+    "group_id": "faq-500",
+    "role": "customer",
+    "holdout": false
+  },
+  {
+    "ticket_id": "F501",
+    "group_id": "faq-501",
+    "role": "customer",
+    "holdout": false
+  },
+  {
+    "ticket_id": "F502",
+    "group_id": "faq-502",
+    "role": "customer",
+    "holdout": false
+  },
+  {
+    "ticket_id": "F503",
+    "group_id": "faq-503",
+    "role": "customer",
+    "holdout": false
+  },
+  {
+    "ticket_id": "F504",
+    "group_id": "faq-504",
+    "role": "customer",
+    "holdout": false
+  },
+  {
+    "ticket_id": "F505",
+    "group_id": "faq-505",
+    "role": "customer",
+    "holdout": false
+  },
+  {
+    "ticket_id": "F506",
+    "group_id": "faq-506",
+    "role": "customer",
+    "holdout": false
+  },
+  {
+    "ticket_id": "F507",
+    "group_id": "faq-507",
+    "role": "customer",
+    "holdout": true
+  }
+]

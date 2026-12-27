@@ -1,0 +1,29 @@
+[
+  {
+    "type": "policy",
+    "id": "P-104",
+    "policy_id": "P-104",
+    "product": "travel",
+    "effective_at": "2026-11-01T00:00:00Z",
+    "term_key": "TRAVEL-1",
+    "coverage_cents": 500000
+  },
+  {
+    "type": "policy",
+    "id": "P-H201",
+    "policy_id": "P-H201",
+    "product": "home",
+    "effective_at": "2026-09-01T00:00:00Z",
+    "term_key": "HOME-1",
+    "coverage_cents": 8000000
+  },
+  {
+    "type": "policy",
+    "id": "P-M301",
+    "policy_id": "P-M301",
+    "product": "motor",
+    "effective_at": "2026-09-15T00:00:00Z",
+    "term_key": "MOTOR-1",
+    "coverage_cents": 12000000
+  }
+]

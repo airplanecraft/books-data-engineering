@@ -1,0 +1,17 @@
+{
+  "batch": "desk-104",
+  "source": "ch16+training-desk",
+  "version": "ch17-v1",
+  "rows": {
+    "exclusions.json": 1,
+    "lineage.json": 1,
+    "permissions.json": 1,
+    "train.jsonl": 2
+  },
+  "files": {
+    "exclusions.json": "9d2e468da25dbe28504889ce61847deb364a9652b7d331a311cba5432870818d",
+    "lineage.json": "9a269b0b7503202b6bef12678d410a4680d0d6ad3e57c06fcbe1a26185bf24a4",
+    "permissions.json": "19fcaa265080203895c6e207598f198dd7d1a1f7357e4361d31b8ad91b0e9c10",
+    "train.jsonl": "6fc5f342649d98c74e0d522ab7069e28f5cbf672a67ec5a0735381827f4f8995"
+  }
+}

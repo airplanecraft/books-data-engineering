@@ -1,0 +1,26 @@
+[
+  {
+    "event_id": "sub-1",
+    "case_id": "SUB-17",
+    "leg": "email",
+    "rev": 1,
+    "status": "active",
+    "amount_cents": 0
+  },
+  {
+    "event_id": "sub-2",
+    "case_id": "SUB-17",
+    "leg": "email",
+    "rev": 2,
+    "status": "deleted",
+    "amount_cents": 0
+  },
+  {
+    "event_id": "sub-1-late",
+    "case_id": "SUB-17",
+    "leg": "email",
+    "rev": 1,
+    "status": "active",
+    "amount_cents": 0
+  }
+]

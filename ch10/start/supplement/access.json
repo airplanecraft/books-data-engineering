@@ -1,0 +1,59 @@
+{
+  "clock": "2026-11-05T10:15:00Z",
+  "grants": [
+    {
+      "role": "customer",
+      "purpose": "self-service",
+      "starts": "2026-11-01T00:00:00Z",
+      "expires": "2026-12-01T00:00:00Z",
+      "withdrawn": null,
+      "order_id": "TR-104",
+      "subject": "person-A"
+    },
+    {
+      "role": "agent",
+      "purpose": "case-work",
+      "starts": "2026-11-01T00:00:00Z",
+      "expires": "2026-12-01T00:00:00Z",
+      "withdrawn": null,
+      "order_id": "TR-104",
+      "subject": null
+    },
+    {
+      "role": "quality",
+      "purpose": "review",
+      "starts": "2026-11-01T00:00:00Z",
+      "expires": "2026-12-01T00:00:00Z",
+      "withdrawn": null,
+      "order_id": "TR-104",
+      "subject": null
+    },
+    {
+      "role": "quality",
+      "purpose": "training",
+      "starts": "2026-11-01T00:00:00Z",
+      "expires": "2026-12-01T00:00:00Z",
+      "withdrawn": "2026-11-05T10:12:00Z",
+      "order_id": "TR-104",
+      "subject": null
+    },
+    {
+      "role": "pipeline",
+      "purpose": "dated-evidence",
+      "starts": "2026-11-01T00:00:00Z",
+      "expires": "2026-12-01T00:00:00Z",
+      "withdrawn": null,
+      "order_id": null,
+      "subject": null
+    },
+    {
+      "role": "scheduler",
+      "purpose": "daily-run",
+      "starts": "2026-11-01T00:00:00Z",
+      "expires": "2026-12-01T00:00:00Z",
+      "withdrawn": null,
+      "order_id": null,
+      "subject": null
+    }
+  ]
+}

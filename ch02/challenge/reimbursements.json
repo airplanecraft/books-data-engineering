@@ -1,0 +1,6 @@
+[
+  {"claim":"E1","amount":37,"currency":"USD","unit":"cents","received_at":"2026-10-01T00:15:00+02:00"},
+  {"claim":"E2","amount":37,"currency":"USD","unit":"dollars","received_at":null},
+  {"claim":"E3","amount":37,"currency":"EUR","unit":null},
+  {"claim":"E4","amount":0,"currency":"EUR","unit":"cents","received_at":"2026-10-01T00:15:00"}
+]

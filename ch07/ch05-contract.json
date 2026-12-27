@@ -1,0 +1,25 @@
+{
+  "batch": "4dc1402d77954235fe93c53c0d18d0126a3a316920d6e5dc17393032531ed6b0",
+  "files": [
+    "months/month=2026-03/data_0.parquet",
+    "months/month=2026-04/data_0.parquet",
+    "parquet/customer_map.parquet",
+    "parquet/differences.parquet",
+    "parquet/orders.parquet",
+    "parquet/receipts.parquet",
+    "parquet/roles.parquet",
+    "supplement/manifest.json",
+    "supplement/readings.csv",
+    "upstream/differences.csv",
+    "upstream/manifest.json",
+    "upstream/source/customer_map.csv",
+    "upstream/source/manifest.json",
+    "upstream/source/orders.csv",
+    "upstream/source/receipts.csv",
+    "upstream/source/roles.csv",
+    "upstream/source/source/customers.json",
+    "upstream/source/source/manifest.json",
+    "upstream/source/source/orders.csv",
+    "upstream/source/source/receipts.csv"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "batch": "desk-104",
+  "day": "2026-11-05",
+  "tasks": [
+    "capture",
+    "validate",
+    "package"
+  ],
+  "baseline": [
+    {
+      "key": "travel",
+      "rows": 1
+    },
+    {
+      "key": "home",
+      "rows": 2
+    },
+    {
+      "key": "motor",
+      "rows": 1
+    }
+  ],
+  "permissions": [
+    {
+      "role": "scheduler",
+      "purpose": "daily-run",
+      "starts": "2026-11-01T00:00:00Z",
+      "expires": "2026-12-01T00:00:00Z",
+      "withdrawn": null,
+      "order_id": null,
+      "subject": null
+    }
+  ],
+  "clock": "2026-11-05T10:15:00Z",
+  "input_version": "ch10-v1",
+  "input_sha256": {
+    "asof.json": "0c54bfecfe7016af874892e474f1478889e919a37a37f17e43c3da3b9e1b94f9",
+    "copies.json": "4d9fbece0d7663591e67860886e92f01412a2757245f9fa3e19ed5bdf6a6949f",
+    "lineage.json": "aa92208dd7a157e99da35782d0a15e1d0b9928bc194f4ad0e24551ef9de94117",
+    "operations.json": "39a367f20a60943a3aaa52262702b1adacbd48a62138a231112c0aa02249f67f",
+    "views.json": "51a23a14727f1471ac64b80af8971707d75150078e201158514280f711c2744e"
+  },
+  "interval": [
+    "2026-11-05T00:00:00Z",
+    "2026-11-06T00:00:00Z"
+  ],
+  "checkpoint": "package"
+}
